@@ -292,6 +292,7 @@ jobs:
             'STLs/Z_Idlers/[a]_z_idler_toothed_pulley_pinned_x4.stl'
             'STLs/Z_Idlers/idler_body_x4.stl'
             'STLs/MISC/bed_wagos_5.stl'
+            'STLs/Frame/[a]_1515_angled_bracket_x4.stl'
           )
 
           TO_ZIP=()
