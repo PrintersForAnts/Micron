@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T16:31:52.833Z",
+  "generatedAt": "2026-12-22T16:35:29.427Z",
   "sourceCommit": "f7850015f53b89d88ca2ee9ae72b1e90f8f30ee5",
   "project": {
     "slug": "micron",
@@ -3673,7 +3673,8 @@
       "props": {
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
-            "COSMETIC"
+            "COSMETIC",
+            "FUNCTIONAL"
           ]
         },
         "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
