@@ -1,0 +1,6370 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T13:39:51.983Z",
+  "sourceCommit": "f7850015f53b89d88ca2ee9ae72b1e90f8f30ee5",
+  "project": {
+    "slug": "micron",
+    "title": "Micron"
+  },
+  "stlBaseUrl": "../",
+  "style": {
+    "backgroundColor": "#0b0c0e",
+    "themeColor": "#e1261c",
+    "titleColor": "#f0eeea",
+    "descriptionColor": "#8b929b",
+    "selectorItemNonSelectedColor": "#15171a",
+    "selectorItemNonSelectedTitleColor": "#f0eeea",
+    "selectorItemNonSelectedDescriptionColor": "#8b929b",
+    "selectorItemSelectedColor": "#e1261c",
+    "selectorItemSelectedTitleColor": "#ffffff",
+    "selectorItemSelectedDescriptionColor": "#ffffff",
+    "footerHtml": null,
+    "footerColor": "#8b929b",
+    "accentColor": "#00ff00",
+    "surfaceColor": "#15171a",
+    "textColor": "#f0eeea",
+    "radiusPx": 0,
+    "fontPreset": "technical",
+    "previewBackgroundColor": null,
+    "backgroundImage": null
+  },
+  "palette": [
+    {
+      "id": "dfbd439a-25dd-4f9a-8155-c02d26a8c492",
+      "name": "Black",
+      "hex": "#000000"
+    },
+    {
+      "id": "69b26f62-f8f9-4189-afc6-822565eeaaa2",
+      "name": "Midnight Blue",
+      "hex": "#000088"
+    },
+    {
+      "id": "64953002-c0fc-41ba-b0ec-513d923d18d0",
+      "name": "Blue",
+      "hex": "#0000ff"
+    },
+    {
+      "id": "bb946470-ad1e-474c-aff2-9d2e3b274d99",
+      "name": "Dark Green",
+      "hex": "#008800"
+    },
+    {
+      "id": "75f1d7a2-beed-4d70-bfe1-a031fad7c1fb",
+      "name": "Teal",
+      "hex": "#008888"
+    },
+    {
+      "id": "bd422087-ea33-428a-80a8-109d151007a2",
+      "name": "Azure",
+      "hex": "#0088ff"
+    },
+    {
+      "id": "12c3b9b9-758c-446e-8e21-0a2689fafdd8",
+      "name": "Green",
+      "hex": "#00ff00"
+    },
+    {
+      "id": "b30e18a1-fde6-4173-aaf8-ff61e0441ebd",
+      "name": "Spring Green",
+      "hex": "#00ff88"
+    },
+    {
+      "id": "f27fd539-b2b2-4d5b-86d2-c878761d536a",
+      "name": "Cyan",
+      "hex": "#00ffff"
+    },
+    {
+      "id": "0710fe1f-c278-4d6f-942f-ed0c9f1f43ac",
+      "name": "Dark Red",
+      "hex": "#880000"
+    },
+    {
+      "id": "968931e4-380c-4e23-8f91-689e628c4351",
+      "name": "Purple",
+      "hex": "#880088"
+    },
+    {
+      "id": "f17818c1-1849-43bf-ad70-91b3cba8318c",
+      "name": "Violet",
+      "hex": "#8800ff"
+    },
+    {
+      "id": "d9774478-e39f-4581-89d9-61b7b73f3ebc",
+      "name": "Olive",
+      "hex": "#888800"
+    },
+    {
+      "id": "9703dfe7-5310-47a6-9c32-df23a66e19b1",
+      "name": "Gray",
+      "hex": "#888888"
+    },
+    {
+      "id": "17229def-537f-48a1-a2d1-87559c574742",
+      "name": "Periwinkle",
+      "hex": "#8888ff"
+    },
+    {
+      "id": "b15526cb-e9b9-44dc-b1ec-d85a919df475",
+      "name": "Lime",
+      "hex": "#88ff00"
+    },
+    {
+      "id": "c55120cd-9cb7-4bec-be68-4f1322b4d436",
+      "name": "Light Green",
+      "hex": "#88ff88"
+    },
+    {
+      "id": "223a17ca-4f3d-4688-ac22-88099ad657fc",
+      "name": "Pale Cyan",
+      "hex": "#88ffff"
+    },
+    {
+      "id": "37ea589e-8298-4a5e-8288-1d6e0c3667ec",
+      "name": "Red",
+      "hex": "#ff0000"
+    },
+    {
+      "id": "b760e8d3-b1b7-4ee0-b161-1cc1d72d0cdb",
+      "name": "Pink",
+      "hex": "#ff0088"
+    },
+    {
+      "id": "c03b51ac-a8c7-4b52-ac94-077edb772df4",
+      "name": "Magenta",
+      "hex": "#ff00ff"
+    },
+    {
+      "id": "6cbe84c8-4a48-478b-8bf8-754a1f7db28b",
+      "name": "Orange",
+      "hex": "#ff8800"
+    },
+    {
+      "id": "778924c0-aadc-4477-87bf-c1a306abc429",
+      "name": "Salmon",
+      "hex": "#ff8888"
+    },
+    {
+      "id": "c7f6118f-ae41-46cf-9b51-aba4b2435fea",
+      "name": "Orchid",
+      "hex": "#ff88ff"
+    },
+    {
+      "id": "bbcd87a3-4a7e-4f1a-b3df-56a2e007308a",
+      "name": "Yellow",
+      "hex": "#ffff00"
+    },
+    {
+      "id": "e8ca0826-fd19-4701-91c4-09e77e32795d",
+      "name": "Light Yellow",
+      "hex": "#ffff88"
+    },
+    {
+      "id": "8515e0d8-4151-455d-825a-90b3800a3e9b",
+      "name": "Natural",
+      "hex": "#ffffff"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b",
+      "key": "functionality",
+      "title": "Functionality",
+      "description": "Parts are categorised by their functionality. Read description of each category and choose according to your needs",
+      "icon": "code-branch",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_MANY",
+      "values": [
+        {
+          "value": "FUNCTIONAL",
+          "title": "Functional",
+          "description": "Parts needed to assemble a stock functional printer.  Warning: Printer kits may use slightly different parts.",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "OPTIONAL",
+          "title": "Optional",
+          "description": "Parts that enhance overall experience, but are not necessary",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "COSMETIC",
+          "title": "Cosmetic",
+          "description": "Parts that make your printer look cool, even though they have no purpose other than that",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "TEST",
+          "title": "Test",
+          "description": "Calibration parts",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "SUPERCEEDED",
+          "title": "Superseded",
+          "description": "Obsolete parts. If you have an older revision of the printer and you need a replacement part without a plan to upgrade, this is where you will find it",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "TOOLS",
+          "title": "Tools",
+          "description": "Parts which can help you during the build",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "c333c405-079b-4d71-bf8a-d81a643ff26a",
+      "key": "color",
+      "title": "Color",
+      "description": "Parts are intended to be printed in several colors. Each color category allows you to include part for that color in the export and choose the color in which previews will be displayed",
+      "icon": "palette",
+      "propertyType": "COLOR",
+      "validationType": "IGNORE",
+      "values": [
+        {
+          "value": "PRIMARY",
+          "title": "Primary",
+          "description": "Majority of parts uses this color",
+          "selectableIfEmpty": false,
+          "defaultColorId": "dfbd439a-25dd-4f9a-8155-c02d26a8c492"
+        },
+        {
+          "value": "ACCENT",
+          "title": "Accent",
+          "description": "Alternate color which makes details pop",
+          "selectableIfEmpty": false,
+          "defaultColorId": "12c3b9b9-758c-446e-8e21-0a2689fafdd8"
+        },
+        {
+          "value": "TRANSPARENT",
+          "title": "Transparent",
+          "description": "These parts should let some light through. LED diffusers are a good example",
+          "selectableIfEmpty": false,
+          "defaultColorId": "8515e0d8-4151-455d-825a-90b3800a3e9b"
+        },
+        {
+          "value": "OPAQUE",
+          "title": "Opaque",
+          "description": "Parts where color doesn't matter, but it must be non-transparent",
+          "selectableIfEmpty": false,
+          "defaultColorId": "12c3b9b9-758c-446e-8e21-0a2689fafdd8"
+        }
+      ]
+    },
+    {
+      "id": "008ea6d2-784a-42c7-a500-7b7af8fdc698",
+      "key": "amount",
+      "title": "Amount",
+      "description": "Number of same part needed",
+      "icon": "hashtag",
+      "propertyType": "AMOUNT",
+      "validationType": "IGNORE",
+      "values": []
+    },
+    {
+      "id": "f17d969b-636f-467a-a67a-f080aadaad66",
+      "key": "controller-mounts",
+      "title": "MCU",
+      "description": "Which controller will you be using?",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "btt_manta",
+          "title": "Bigtreetech Manta M8P",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "ldo_leviathan",
+          "title": "LDO Leviathan",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "btt_octopus",
+          "title": "Bigtreetech Octopus",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "mks_monster",
+          "title": "MKS Monster",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd",
+      "key": "skirt-size",
+      "title": "Build size",
+      "description": "Some parts differ depending on your build size",
+      "icon": "ruler",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "120",
+          "title": "120 mm",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "180",
+          "title": "180 mm",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "44666561-df34-46a3-80c5-689361c2872f",
+      "key": "inlet",
+      "title": "Power inlet",
+      "description": "Which power inlet are you using?",
+      "icon": "bolt",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "adamstech",
+          "title": "Adamstech",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "filtered",
+          "title": "Filtered",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "f5cd2275-562f-4fc9-aa90-73fe57101fae",
+      "key": "psu-mounts",
+      "title": "PSU",
+      "description": "Choose a mount depending on power supply units you intend to use",
+      "icon": "plug",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "uhp_200",
+          "title": "UHP 200",
+          "description": "Mean Well UHP-200 mounted on the DIN rail",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "lcp300",
+          "title": "LDO LCP300",
+          "description": "Power supply shipped with the LDO kit",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "3c90d301-14f2-49e6-9122-125fabf5a0fd",
+      "key": "z-drives",
+      "title": "Z-drive",
+      "description": "Z-drives move gantry corners vertically. Several options of motors and gearings are available",
+      "icon": "gears",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "g2z",
+          "title": "G2Z",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "nema_14",
+          "title": "Nema 14",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "nema_17",
+          "title": "Nema 17",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "nema_14_metal",
+          "title": "Nema 14 + printed 64 tooth gears",
+          "description": "If you were unable to source metal 64 tooth gears, printed option is available",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "nema_17_metal",
+          "title": "Nema 17 + printed 64 tooth gears",
+          "description": "If you were unable to source metal 64 tooth gears, printed option is available",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "44573811-75f6-4106-8786-46003cc21015",
+      "key": "feet",
+      "title": "Feet",
+      "description": "Feet divide the Micron from the surface they are being placed on. Options are:",
+      "icon": "shoe-prints",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "rubber_feet",
+          "title": "Rubber feet",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "hula_feet",
+          "title": "Hula feet",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "32cf6057-b2e3-415e-b44e-c5c8c70ac1ca",
+      "key": "z-joint",
+      "title": "Z-joints",
+      "description": "Z-Joints are parts connecting the gantry to Z-rails",
+      "icon": "anchor",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "rigid",
+          "title": "Rigid",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "kglm",
+          "title": "KGLM",
+          "description": "Uses spherical bearings",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "e8d96254-b4ee-4823-87eb-33556cd0f697",
+      "key": "ab-drives-shear",
+      "title": "Motor mounts",
+      "description": "Motor mounts can have additional support for motor shafts, choose an option depending on the hardware you sourced",
+      "icon": "life-ring",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "stock",
+          "title": "Stock",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "double_shear",
+          "title": "Double shear",
+          "description": "Includes extra parts which add additional support to motor shaft",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "881258b5-6e71-43a4-9116-3037955ab72a",
+      "key": "ab-drive-bearings-shaft",
+      "title": "AB drives",
+      "description": "AB drives use bearing stacks to route belts. Bearing stacks use a shaft which passes through center of the bearing stack. Choose options according to shaft type you sourced",
+      "icon": "layer-group",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "m3_bolt",
+          "title": "M3 bolt",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "m3_pin",
+          "title": "M3 pin",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "3c006f55-b163-465e-acb6-064d92a3d55b",
+      "key": "front-idlers",
+      "title": "Front idler type",
+      "description": "Choose how bearings on your front idlers will be supported",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "stock",
+          "title": "Stock",
+          "description": "Toothed idlers",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "pinned",
+          "title": "Pinned",
+          "description": "An M3 pin is used as a shaft for the bearings",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "01b0464f-a6ce-4774-8653-5bc0074a1149",
+      "key": "front-idler-logo",
+      "title": "Idler logo",
+      "description": "Front idlers can optionally include a logo. Do you want to use parts with a logo?",
+      "icon": "icons",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "no",
+          "title": "No",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "yes",
+          "title": "Yes",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4",
+      "key": "xy-joints",
+      "title": "XY joints",
+      "description": "XY joints use bearing stacks to route belts. Bearing stacks use a shaft which passes through center of the bearing stack. Choose options according to shaft type you sourced",
+      "icon": "layer-group",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "m3_bolt",
+          "title": "M3 bolt",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "m3_pin",
+          "title": "M3 pin",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "live_idlers",
+          "title": "Live idlers",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c",
+      "key": "endstops",
+      "title": "Endstops",
+      "description": "Which type of homing will you use?",
+      "icon": "house",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "df2",
+          "title": "Microswitches",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "sensorless",
+          "title": "Sensorless",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "baddec88-7f5d-4d08-9083-0c5a2347719b",
+      "key": "chain-holes",
+      "title": "Chain",
+      "description": "Cable chains are used to route wires on a predetermined path. Depending on the manufacturer, the number of holes of end links may vary. What amount of holes do your sourced cable chains have?",
+      "icon": "chain",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "2_holes",
+          "title": "2 holes",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "3_holes",
+          "title": "3 holes",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "3d746645-df6b-4252-b50c-6016bac636dd",
+      "key": "umbilical-gland",
+      "title": "Umbilical gland",
+      "description": "Umbilical cord is terminated at AB drives and offers several options for umbilical gland.",
+      "icon": "paperclip",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "m12",
+          "title": "M12",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "pg7",
+          "title": "PG7",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "pg9",
+          "title": "PG9",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "ccfa4491-8a4c-41b9-882b-cb6ad2251885",
+      "key": "probes",
+      "title": "Probe",
+      "description": "Probe allows the printer to determine correct z-offset and create a bed mesh. The probe used determines the mount which needs to be printed",
+      "icon": "heart-pulse",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "beacon",
+          "title": "Beacon",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "biqu_microprobe",
+          "title": "BIQU microprobe",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "klicky_wired_mount",
+          "title": "Klicky wired",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "klicky_pcb",
+          "title": "Klicky PCB",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "065dc716-58f9-4bdc-bdec-d07c5c3b2b56",
+      "key": "z-idlers",
+      "title": "Z-idlers",
+      "description": "Z-idlers are placed on opposite side of Z-belts to the Z-drives. Options are:",
+      "icon": "life-ring",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "stock",
+          "title": "Toothed idlers - screw",
+          "description": "Toothed idlers using screw as shaft",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "bearing_stacks",
+          "title": "Bearing stacks - screw",
+          "description": "Bearing stacks using screw as shaft",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "stock_pin",
+          "title": "Toothed idlers - pin",
+          "description": "Toothed idlers using pin as shaft",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "bearing_stacks_pin",
+          "title": "Bearing stacks - pin",
+          "description": "Bearing stacks using pin as shaft",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "live_idlers",
+          "title": "Live idlers",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "523f8def-1b0f-43d4-a6b3-2c9a1988664a",
+      "key": "optional-parts",
+      "title": "Optional parts",
+      "description": "Choose from a list of parts below",
+      "icon": "shapes",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ANY",
+      "values": [
+        {
+          "value": "filter",
+          "title": "Filter",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "handle",
+          "title": "Handle",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "bedfans",
+          "title": "Bedfans",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "47b70a57-a8a1-4883-8144-52a407a43bda",
+      "key": "filter-options",
+      "title": "Filter",
+      "description": "Filter requires power distribution for fan. Mounts are available for:",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "wago_412",
+          "title": "Wago 412",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "wago_413",
+          "title": "Wago 413",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "compact",
+          "title": "Compact mount",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "c7e4faf5-95e9-46fd-87f6-aa03e66e8001",
+      "key": "reverse-bowden",
+      "title": "Reverse bowden",
+      "description": "PTFE passes through rear panel into the chamber. It is being held in place by a coupler. Choose an option depending on the coupler you sourced",
+      "icon": "arrows-up-down",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "m10",
+          "title": "M10",
+          "description": "Single color option",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "m10_mmu",
+          "title": "M10 with inserts",
+          "description": "Uses accent insert pieces to achieve a dual colour finish",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "ecas",
+          "title": "ECAS",
+          "description": "Single colour option, no accent inserts",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "ecas_mmu",
+          "title": "ECAS with inserts",
+          "description": "Uses accent insert pieces to achieve a dual colour finish",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "no_collet",
+          "title": "No collect",
+          "description": "Single colour option, no accent inserts",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "no_collect_mmu",
+          "title": "No collet with inserts",
+          "description": "Uses accent insert pieces to achieve a dual colour finish",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "84d6e4bd-0f0c-430b-bab9-989c9dd444e1",
+      "key": "panel-clips",
+      "title": "Panel clips",
+      "description": "Choose style of panel mounting clips",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "screw",
+          "title": "Screw",
+          "description": "Clips are held onto frame with screws",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "twist",
+          "title": "Twist",
+          "description": "Clips use printed twist keys for attaching to frame",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "efe8bcb2-90c7-41b5-b604-2b12db9640b3",
+      "key": "display",
+      "title": "Display",
+      "description": "Screen being used on the build will be:",
+      "icon": "desktop",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "headless",
+          "title": "Headless",
+          "description": "No display will be used, a blanking plate will be provided instead",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "tft35",
+          "title": "TFT35",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "waveshare43",
+          "title": "Waveshare 4.3",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "8a01e267-1e50-4827-b68a-4dc192bf2448",
+      "key": "tools",
+      "title": "Tools",
+      "description": "Several tool sets are available for helping you in your build",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_MANY",
+      "values": [
+        {
+          "value": "bed_tools",
+          "title": "Bed Tools",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "panel_tools",
+          "title": "Panel tools",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "rail_tools",
+          "title": "Rail tools",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "nddn",
+          "title": "Nut preloader",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
+    {
+      "id": "714f26ae-a675-4901-be45-13210ccaad4a",
+      "key": "kit-specific",
+      "title": "Kit specific parts",
+      "description": "Parts specific to a hardware kit you bought",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "none",
+          "title": "None",
+          "description": "Your parts are self-sourced",
+          "selectableIfEmpty": true
+        },
+        {
+          "value": "ldo",
+          "title": "LDO",
+          "selectableIfEmpty": false
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "50b991e8-03bf-428a-9c6d-132544e2fc0c",
+      "path": "STLs/Electronics/1515_Din_rail_mount_x4.stl",
+      "name": "1515_Din_rail_mount_x4.stl",
+      "sizeBytes": 141884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7525a2e4-1547-4f9f-bf25-689b08d893ba",
+      "path": "STLs/Electronics/Controller_Mounts/BTT/Manta_M8P_2pc.stl",
+      "name": "Manta_M8P_2pc.stl",
+      "sizeBytes": 1477584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "f17d969b-636f-467a-a67a-f080aadaad66": {
+          "values": [
+            "btt_manta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dbabaa33-3667-4966-85ce-37207a4deb5e",
+      "path": "STLs/Electronics/Controller_Mounts/BTT/Octopus_2pc.stl",
+      "name": "Octopus_2pc.stl",
+      "sizeBytes": 1604684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "f17d969b-636f-467a-a67a-f080aadaad66": {
+          "values": [
+            "btt_octopus"
+          ]
+        }
+      }
+    },
+    {
+      "id": "65f71f49-71fc-4fdf-9432-44863aa713ee",
+      "path": "STLs/Electronics/Controller_Mounts/LDO/Leviathan_2pc.stl",
+      "name": "Leviathan_2pc.stl",
+      "sizeBytes": 1402284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "f17d969b-636f-467a-a67a-f080aadaad66": {
+          "values": [
+            "ldo_leviathan"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7cb765bc-8d62-4539-898d-98df5528eadb",
+      "path": "STLs/Electronics/Controller_Mounts/MKS/Monster8_2pc.stl",
+      "name": "Monster8_2pc.stl",
+      "sizeBytes": 1632084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "f17d969b-636f-467a-a67a-f080aadaad66": {
+          "values": [
+            "mks_monster"
+          ]
+        }
+      }
+    },
+    {
+      "id": "001b56ce-10d7-48b2-9f0d-921c2a61c0df",
+      "path": "STLs/Electronics/Controller_Mounts/PI/Raspberry_Pi.stl",
+      "name": "Raspberry_Pi.stl",
+      "sizeBytes": 1111384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a661f41a-c9a9-4bab-bf96-05e2a4b2f897",
+      "path": "STLs/Electronics/Controller_Mounts/pcb_din_clip_x3.stl",
+      "name": "pcb_din_clip_x3.stl",
+      "sizeBytes": 65484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "01fa2c19-ec3e-4b30-985f-2fce31eefa12",
+      "path": "STLs/Electronics/PSU_Mounts/UHP_200_din_bracket_x2.stl",
+      "name": "UHP_200_din_bracket_x2.stl",
+      "sizeBytes": 139684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "f5cd2275-562f-4fc9-aa90-73fe57101fae": {
+          "values": [
+            "uhp_200"
+          ]
+        }
+      }
+    },
+    {
+      "id": "478bb3cf-0813-402f-af91-c5f159e6ae31",
+      "path": "STLs/Electronics/WAGO_Mounts/WAGO_221-413_1515_x1.stl",
+      "name": "WAGO_221-413_1515_x1.stl",
+      "sizeBytes": 83184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "99998063-42f7-4667-bbca-bba782969266",
+      "path": "STLs/Electronics/WAGO_Mounts/WAGO_221-413_din_clip_x1.stl",
+      "name": "WAGO_221-413_din_clip_x1.stl",
+      "sizeBytes": 136184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "81106516-aafb-46e8-9c5d-285f809d897e",
+      "path": "STLs/Frame/120_m2_nut_adapter_x6.stl",
+      "name": "120_m2_nut_adapter_x6.stl",
+      "sizeBytes": 97884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "6"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ec9ce6b0-0bb3-46c5-9ef8-4af7c84a832b",
+      "path": "STLs/Frame/180_long_m2_nut_adapter_x6.stl",
+      "name": "180_long_m2_nut_adapter_x6.stl",
+      "sizeBytes": 140884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "6"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "855e6a16-70c3-4e45-a3a8-a49ba89bbfa9",
+      "path": "STLs/Frame/[a]_1515_angled_bracket_x4.stl",
+      "name": "[a]_1515_angled_bracket_x4.stl",
+      "sizeBytes": 183784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "657e2578-1ebd-44d7-98d5-95281d93937d",
+      "path": "STLs/Gantry/AB_Drives/[a]_y_endstop_sensorless_plug_x1.stl",
+      "name": "[a]_y_endstop_sensorless_plug_x1.stl",
+      "sizeBytes": 1484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d66dd13a-2b93-4ebd-a2d2-844fc6f7f900",
+      "path": "STLs/Gantry/AB_Drives/a_drive_lower_pinned_x1.stl",
+      "name": "a_drive_lower_pinned_x1.stl",
+      "sizeBytes": 283884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_pin"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8dc9f991-4418-498f-aa07-84531ea80662",
+      "path": "STLs/Gantry/AB_Drives/a_drive_lower_x1.stl",
+      "name": "a_drive_lower_x1.stl",
+      "sizeBytes": 424884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_bolt"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9b85a390-5f9f-4197-9185-55a50109d665",
+      "path": "STLs/Gantry/AB_Drives/a_drive_upper_pinned_x1.stl",
+      "name": "a_drive_upper_pinned_x1.stl",
+      "sizeBytes": 447184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_pin"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "4eafce3e-7835-4c48-8e80-22eafd9b3dad",
+      "path": "STLs/Gantry/AB_Drives/a_drive_upper_x1.stl",
+      "name": "a_drive_upper_x1.stl",
+      "sizeBytes": 448584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_bolt"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7eb7329a-af59-4bde-b5cb-4882ae2d012e",
+      "path": "STLs/Gantry/AB_Drives/b_drive_lower_pinned_x1.stl",
+      "name": "b_drive_lower_pinned_x1.stl",
+      "sizeBytes": 424284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_pin"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5cabcc12-02a8-401b-bd99-f2a3f2883794",
+      "path": "STLs/Gantry/AB_Drives/b_drive_lower_x1.stl",
+      "name": "b_drive_lower_x1.stl",
+      "sizeBytes": 430284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_bolt"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6d2dc7bb-b54a-4148-9d97-055fcb3e4827",
+      "path": "STLs/Gantry/AB_Drives/b_drive_upper_pinned_x1.stl",
+      "name": "b_drive_upper_pinned_x1.stl",
+      "sizeBytes": 440784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_pin"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bb030019-8bf4-453d-be94-b299417cd47e",
+      "path": "STLs/Gantry/AB_Drives/b_drive_upper_x1.stl",
+      "name": "b_drive_upper_x1.stl",
+      "sizeBytes": 442184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "stock",
+            "double_shear"
+          ]
+        },
+        "881258b5-6e71-43a4-9116-3037955ab72a": {
+          "values": [
+            "m3_bolt"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "df2",
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d97868bf-94b3-4ab4-a6b9-416248311520",
+      "path": "STLs/Gantry/AB_Drives/double_shear_mounts/[a]_double_shear_a_drive_x1.stl",
+      "name": "[a]_double_shear_a_drive_x1.stl",
+      "sizeBytes": 207584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "double_shear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "517e4077-0789-462a-aabf-502d1f264ad9",
+      "path": "STLs/Gantry/AB_Drives/double_shear_mounts/[a]_double_shear_b_drive_x1.stl",
+      "name": "[a]_double_shear_b_drive_x1.stl",
+      "sizeBytes": 207584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "double_shear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3d57878b-9047-4883-b389-887400ec391c",
+      "path": "STLs/Gantry/AB_Drives/double_shear_mounts/ab_drive_twist_lock_bearing_retainer_x2.stl",
+      "name": "ab_drive_twist_lock_bearing_retainer_x2.stl",
+      "sizeBytes": 170484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "e8d96254-b4ee-4823-87eb-33556cd0f697": {
+          "values": [
+            "double_shear"
+          ]
+        }
+      }
+    },
+    {
+      "id": "0a023b3f-88fd-4372-a48a-1c0294f089dc",
+      "path": "STLs/Gantry/Idlers/[a]_front_cover_logo_x2.stl",
+      "name": "[a]_front_cover_logo_x2.stl",
+      "sizeBytes": 50684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "01b0464f-a6ce-4774-8653-5bc0074a1149": {
+          "values": [
+            "yes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c518179b-a639-4da3-8c78-03f175deeb0d",
+      "path": "STLs/Gantry/Idlers/[a]_front_cover_x2.stl",
+      "name": "[a]_front_cover_x2.stl",
+      "sizeBytes": 47484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "01b0464f-a6ce-4774-8653-5bc0074a1149": {
+          "values": [
+            "no"
+          ]
+        }
+      }
+    },
+    {
+      "id": "555e172c-95af-473f-9acd-978d1bebda9b",
+      "path": "STLs/Gantry/Idlers/[a]_idler_carrier_pinned_x2.stl",
+      "name": "[a]_idler_carrier_pinned_x2.stl",
+      "sizeBytes": 113684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c006f55-b163-465e-acb6-064d92a3d55b": {
+          "values": [
+            "pinned"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9a09e6b8-08dd-46df-9c5c-d76efd652c5d",
+      "path": "STLs/Gantry/Idlers/[a]_idler_carrier_x2.stl",
+      "name": "[a]_idler_carrier_x2.stl",
+      "sizeBytes": 121484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c006f55-b163-465e-acb6-064d92a3d55b": {
+          "values": [
+            "stock"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cc05dba6-cae3-4d5f-a3fd-44394de9c37c",
+      "path": "STLs/Gantry/Idlers/bfi_logo_insert_x2.stl",
+      "name": "bfi_logo_insert_x2.stl",
+      "sizeBytes": 5584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "01b0464f-a6ce-4774-8653-5bc0074a1149": {
+          "values": [
+            "yes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5d0cb287-e43b-4a40-87f8-c7d89ef1bf3e",
+      "path": "STLs/Gantry/Idlers/idler_housing_x2.stl",
+      "name": "idler_housing_x2.stl",
+      "sizeBytes": 619084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9ccfdfa1-ce6b-47f3-adb4-932b875f2de8",
+      "path": "STLs/Gantry/X_Axis/Probes/[a]_x_endstop_sensorless_bumper_x1.stl",
+      "name": "[a]_x_endstop_sensorless_bumper_x1.stl",
+      "sizeBytes": 76584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "6af5f7d0-758b-4ed9-a1bc-e1b144c8530c": {
+          "values": [
+            "sensorless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f8c2ea6d-1242-4186-93d7-a3f517e799c3",
+      "path": "STLs/Gantry/X_Axis/Probes/beacon_probe_mount_hf_x1.stl",
+      "name": "beacon_probe_mount_hf_x1.stl",
+      "sizeBytes": 336384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "beacon"
+          ]
+        }
+      }
+    },
+    {
+      "id": "05a66d94-626b-4878-ac42-5298cb9fdd6c",
+      "path": "STLs/Gantry/X_Axis/Probes/beacon_probe_mount_uhf_x1.stl",
+      "name": "beacon_probe_mount_uhf_x1.stl",
+      "sizeBytes": 408184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "beacon"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f857ee05-0e6e-412c-a4fe-6f8a30f3f256",
+      "path": "STLs/Gantry/X_Axis/Probes/beacon_probe_mount_x1.stl",
+      "name": "beacon_probe_mount_x1.stl",
+      "sizeBytes": 642584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "beacon"
+          ]
+        }
+      }
+    },
+    {
+      "id": "584479fc-e586-4bfc-a157-a1011bfac9db",
+      "path": "STLs/Gantry/X_Axis/Probes/biqu_microprobe_mount_x1.stl",
+      "name": "biqu_microprobe_mount_x1.stl",
+      "sizeBytes": 268884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "biqu_microprobe"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7d21c520-9b95-404e-baa7-894df4a9574a",
+      "path": "STLs/Gantry/X_Axis/Probes/bottom_brace_x1.stl",
+      "name": "bottom_brace_x1.stl",
+      "sizeBytes": 119484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9cc7d97a-d3f0-4a45-908e-2eaad2dd7295",
+      "path": "STLs/Gantry/X_Axis/Probes/klicky_probe_pcb_mount_x1.stl",
+      "name": "klicky_probe_pcb_mount_x1.stl",
+      "sizeBytes": 344784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "klicky_pcb"
+          ]
+        }
+      }
+    },
+    {
+      "id": "617b9466-6d53-4a3a-afc1-09d132b9338b",
+      "path": "STLs/Gantry/X_Axis/Probes/klicky_probe_wired_mount_x1.stl",
+      "name": "klicky_probe_wired_mount_x1.stl",
+      "sizeBytes": 433184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "klicky_wired_mount"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8731d116-b681-4e4e-8de3-216fd965952a",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/Live_Idlers/[a]_printed_spacer_x2.stl",
+      "name": "[a]_printed_spacer_x2.stl",
+      "sizeBytes": 98984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "e9944db6-ea11-48fa-af1c-37fc01940d4c",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/Live_Idlers/xy_joint_lower_left_live_idlers_x1.stl",
+      "name": "xy_joint_lower_left_live_idlers_x1.stl",
+      "sizeBytes": 554884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ef1b61c8-36be-439c-b47b-5c568e020488",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/Live_Idlers/xy_joint_lower_right_live_idlers_x1.stl",
+      "name": "xy_joint_lower_right_live_idlers_x1.stl",
+      "sizeBytes": 623284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cd72bbde-9bf0-4eec-b7bd-d27dce7ca9dc",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/Live_Idlers/xy_joint_upper_left_live_idlers_x1.stl",
+      "name": "xy_joint_upper_left_live_idlers_x1.stl",
+      "sizeBytes": 413284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7e8b7241-a85c-418f-aed5-b9a01db32f44",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/Live_Idlers/xy_joint_upper_right_live_idlers_x1.stl",
+      "name": "xy_joint_upper_right_live_idlers_x1.stl",
+      "sizeBytes": 371884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ce7dc91f-b90f-428c-880f-8404e27b1294",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_lower_left_pinned_x1.stl",
+      "name": "xy_joint_lower_left_pinned_x1.stl",
+      "sizeBytes": 493584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dbac360a-504e-4a20-9f2f-0c72607f95df",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_lower_left_x1.stl",
+      "name": "xy_joint_lower_left_x1.stl",
+      "sizeBytes": 525484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_bolt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "814a98a9-52e3-42fa-904e-96a3c0beb18d",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_lower_right_pinned_x1.stl",
+      "name": "xy_joint_lower_right_pinned_x1.stl",
+      "sizeBytes": 487684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f7403d39-c07b-4d23-a511-c4aa4f40877d",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_lower_right_x1.stl",
+      "name": "xy_joint_lower_right_x1.stl",
+      "sizeBytes": 520684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_bolt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "169affc4-baf1-4cc6-b353-292bc0d6d444",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_upper_left_pinned_x1.stl",
+      "name": "xy_joint_upper_left_pinned_x1.stl",
+      "sizeBytes": 347484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5df17d70-926b-44ae-a4d5-2db9f38a08b9",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_upper_left_x1.stl",
+      "name": "xy_joint_upper_left_x1.stl",
+      "sizeBytes": 362584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_bolt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "488fa66d-63f5-4d2d-8c25-bd14f1db4124",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_upper_right_pinned_x1.stl",
+      "name": "xy_joint_upper_right_pinned_x1.stl",
+      "sizeBytes": 316584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5592463f-8c7a-47a4-9131-cb2b40c25b7a",
+      "path": "STLs/Gantry/X_Axis/XY_Joints/xy_joint_upper_right_x1.stl",
+      "name": "xy_joint_upper_right_x1.stl",
+      "sizeBytes": 330984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "9f2ef150-6eb9-4a9b-8c7b-dff482f79bf4": {
+          "values": [
+            "m3_bolt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7e4b6816-ebbc-41b3-b664-1b44c022711e",
+      "path": "STLs/Gantry/X_Axis/x_carriage_mgn9h_x1.stl",
+      "name": "x_carriage_mgn9h_x1.stl",
+      "sizeBytes": 1055884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "87ed8c3d-ca22-4a1b-9d9f-b9fb7d3e2541",
+      "path": "STLs/Gantry/Z_Joints/[a]_rigid_z_joints_x4.stl",
+      "name": "[a]_rigid_z_joints_x4.stl",
+      "sizeBytes": 370084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "32cf6057-b2e3-415e-b44e-c5c8c70ac1ca": {
+          "values": [
+            "rigid"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cae61ceb-8494-48c9-9bdd-1eedc97ad374",
+      "path": "STLs/Gantry/Z_Joints/[a]_z_joint_KGLM_x4.stl",
+      "name": "[a]_z_joint_KGLM_x4.stl",
+      "sizeBytes": 245684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "32cf6057-b2e3-415e-b44e-c5c8c70ac1ca": {
+          "values": [
+            "kglm"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d94e504b-a24b-4468-8ffc-200208ed7df2",
+      "path": "STLs/Gantry/[a]_klicky_gantry_dock.stl",
+      "name": "[a]_klicky_gantry_dock.stl",
+      "sizeBytes": 131484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "klicky_wired_mount",
+            "klicky_pcb"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c6e2d659-e6f9-457c-80c5-a0e154a107ed",
+      "path": "STLs/Gantry/[a]_klicky_gantry_probe_dock.stl",
+      "name": "[a]_klicky_gantry_probe_dock.stl",
+      "sizeBytes": 620784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "ccfa4491-8a4c-41b9-882b-cb6ad2251885": {
+          "values": [
+            "klicky_wired_mount",
+            "klicky_pcb"
+          ]
+        }
+      }
+    },
+    {
+      "id": "365ef0a2-d4e6-41a1-9869-c57ec32aa90f",
+      "path": "STLs/Gantry/[a]_z_belt_clamp_mirror_x4.stl",
+      "name": "[a]_z_belt_clamp_mirror_x4.stl",
+      "sizeBytes": 1417767,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "83238101-f265-437c-836e-518ef4c61a23",
+      "path": "STLs/Gantry/[a]_z_belt_clamp_x4.stl",
+      "name": "[a]_z_belt_clamp_x4.stl",
+      "sizeBytes": 274184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9ed87b64-b151-4091-a0a7-07b07b45c6f5",
+      "path": "STLs/Kit_Specific_Parts/LDO/bed_aux_umbilical_mount_x1.stl",
+      "name": "bed_aux_umbilical_mount_x1.stl",
+      "sizeBytes": 106684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3c4758d2-169b-4828-ba3d-aac10ac0207d",
+      "path": "STLs/Kit_Specific_Parts/LDO/cob_1515_150_mount_x1.stl",
+      "name": "cob_1515_150_mount_x1.stl",
+      "sizeBytes": 38484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "85b2d491-2502-4d8c-ba4b-151ae766f2fe",
+      "path": "STLs/Kit_Specific_Parts/LDO/ldo_lcp300_psu_mount_din_clip_x2.stl",
+      "name": "ldo_lcp300_psu_mount_din_clip_x2.stl",
+      "sizeBytes": 61484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "f5cd2275-562f-4fc9-aa90-73fe57101fae": {
+          "values": [
+            "lcp300"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a094fdc1-810d-484b-bf44-7918d3897859",
+      "path": "STLs/Kit_Specific_Parts/LDO/ldo_lcp300_psu_mount_x1.stl",
+      "name": "ldo_lcp300_psu_mount_x1.stl",
+      "sizeBytes": 352684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "f5cd2275-562f-4fc9-aa90-73fe57101fae": {
+          "values": [
+            "lcp300"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "287ce003-4450-444f-a798-54d3d731a13c",
+      "path": "STLs/Kit_Specific_Parts/LDO/led_pcb_1515_mount_x1.stl",
+      "name": "led_pcb_1515_mount_x1.stl",
+      "sizeBytes": 119484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bd36be6a-99db-4c68-bdf9-7e040be51394",
+      "path": "STLs/Kit_Specific_Parts/LDO/nh36_usb_adapter_cover_x1.stl",
+      "name": "nh36_usb_adapter_cover_x1.stl",
+      "sizeBytes": 209484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "196ec15e-8113-4c10-8f01-9327c88c44fe",
+      "path": "STLs/Kit_Specific_Parts/LDO/nh36_usb_adapter_micron_mount_x1.stl",
+      "name": "nh36_usb_adapter_micron_mount_x1.stl",
+      "sizeBytes": 270284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8089d2b1-ac70-438f-8d76-5f7fb887c09e",
+      "path": "STLs/Kit_Specific_Parts/LDO/skirt_fan_pcb_x1.stl",
+      "name": "skirt_fan_pcb_x1.stl",
+      "sizeBytes": 360884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "714f26ae-a675-4901-be45-13210ccaad4a": {
+          "values": [
+            "ldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7b03214c-87fb-48f4-acec-f07a1d533027",
+      "path": "STLs/MISC/Bed_Fans/[a]_bed_fan_grill_x2.stl",
+      "name": "[a]_bed_fan_grill_x2.stl",
+      "sizeBytes": 351384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f60a48b5-f8c5-4a7d-9cb8-9e48a2d3f986",
+      "path": "STLs/MISC/Bed_Fans/[a]_z_belt_bed_fan_mount_a_x1.stl",
+      "name": "[a]_z_belt_bed_fan_mount_a_x1.stl",
+      "sizeBytes": 385284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a28898ed-a657-4c05-9c66-718f73e1df76",
+      "path": "STLs/MISC/Bed_Fans/[a]_z_belt_bed_fan_mount_b_x1.stl",
+      "name": "[a]_z_belt_bed_fan_mount_b_x1.stl",
+      "sizeBytes": 308384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "325c246d-5c2e-4a2c-9303-1b0bad418afd",
+      "path": "STLs/MISC/Bed_Fans/z_belt_fan_cover_a.stl",
+      "name": "z_belt_fan_cover_a.stl",
+      "sizeBytes": 245384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "231ff06f-acf9-4fbc-b029-b522d2485cda",
+      "path": "STLs/MISC/Bed_Fans/z_belt_fan_cover_b_.stl",
+      "name": "z_belt_fan_cover_b_.stl",
+      "sizeBytes": 247784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1a91fe6-c3ef-486d-ae0d-c36485e4a615",
+      "path": "STLs/MISC/Filter/[a]_cartridge_lid_x1.stl",
+      "name": "[a]_cartridge_lid_x1.stl",
+      "sizeBytes": 25884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "99d498dc-e017-4543-a392-280b51b08efc",
+      "path": "STLs/MISC/Filter/[a]_cartridge_removal_key_x1.stl",
+      "name": "[a]_cartridge_removal_key_x1.stl",
+      "sizeBytes": 113084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9b321626-7f10-4321-9ba5-b2045ed7afdd",
+      "path": "STLs/MISC/Filter/[a]_filter_magnet_insert_x2.stl",
+      "name": "[a]_filter_magnet_insert_x2.stl",
+      "sizeBytes": 150584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eab19b34-1bd8-45c6-a2cf-37ced2c89660",
+      "path": "STLs/MISC/Filter/[a]_plenum_lid_x1.stl",
+      "name": "[a]_plenum_lid_x1.stl",
+      "sizeBytes": 169784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b8e3d1d2-b306-4ec4-9377-bf61493f4ece",
+      "path": "STLs/MISC/Filter/cartridge_x1.stl",
+      "name": "cartridge_x1.stl",
+      "sizeBytes": 1274884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2977eb5e-82a5-44c4-b971-28eeb0049c37",
+      "path": "STLs/MISC/Filter/compact_mount_a_x1.stl",
+      "name": "compact_mount_a_x1.stl",
+      "sizeBytes": 38184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        },
+        "47b70a57-a8a1-4883-8144-52a407a43bda": {
+          "values": [
+            "compact"
+          ]
+        }
+      }
+    },
+    {
+      "id": "39d4cec0-a8e8-40f6-ae47-4a5cacd5c76d",
+      "path": "STLs/MISC/Filter/compact_mount_b_x1.stl",
+      "name": "compact_mount_b_x1.stl",
+      "sizeBytes": 38184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        },
+        "47b70a57-a8a1-4883-8144-52a407a43bda": {
+          "values": [
+            "compact"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f3053bf7-d3d2-4984-a292-6a2dae0e77dc",
+      "path": "STLs/MISC/Filter/plenum_x1.stl",
+      "name": "plenum_x1.stl",
+      "sizeBytes": 1270184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a810df16-a56d-4dac-bd6c-162cf975f07d",
+      "path": "STLs/MISC/Filter/wago_mount_412_with_bed_fans_x1.stl",
+      "name": "wago_mount_412_with_bed_fans_x1.stl",
+      "sizeBytes": 115684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "bedfans"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c9fb870c-47dc-4b09-a8bc-f6190124909a",
+      "path": "STLs/MISC/Filter/wago_mount_412_x1.stl",
+      "name": "wago_mount_412_x1.stl",
+      "sizeBytes": 104884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "filter"
+          ]
+        },
+        "47b70a57-a8a1-4883-8144-52a407a43bda": {
+          "values": [
+            "wago_412"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9d646150-3ed9-4eea-864f-f41599f376b7",
+      "path": "STLs/MISC/[a]_handle_mounting_cover_a_x2.stl",
+      "name": "[a]_handle_mounting_cover_a_x2.stl",
+      "sizeBytes": 35084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "handle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1fc8900a-bb1b-4d5b-bfe1-63da255e77e2",
+      "path": "STLs/MISC/[a]_handle_mounting_cover_b_x2.stl",
+      "name": "[a]_handle_mounting_cover_b_x2.stl",
+      "sizeBytes": 35084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "handle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "89191fb7-860c-4b0c-88ae-36c90c4001dc",
+      "path": "STLs/MISC/[a]_railstops_x8.stl",
+      "name": "[a]_railstops_x8.stl",
+      "sizeBytes": 44084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "8"
+          ]
+        }
+      }
+    },
+    {
+      "id": "36b6b41d-95ae-48e7-87e2-05ec9f185d30",
+      "path": "STLs/MISC/bed_wagos_3.stl",
+      "name": "bed_wagos_3.stl",
+      "sizeBytes": 180134,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9c25c86f-23d1-4f0c-b4a8-265f94156242",
+      "path": "STLs/MISC/bed_wagos_5.stl",
+      "name": "bed_wagos_5.stl",
+      "sizeBytes": 187284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a11a0226-188e-4a56-b1db-25610991300e",
+      "path": "STLs/MISC/main_handle_x2.stl",
+      "name": "main_handle_x2.stl",
+      "sizeBytes": 45484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "OPTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "523f8def-1b0f-43d4-a6b3-2c9a1988664a": {
+          "values": [
+            "handle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3711f36a-d6a3-4e49-9445-a7188d036cc6",
+      "path": "STLs/Panels/[a]_bowden_tube_entry_inside_cover_MMU_x1.stl",
+      "name": "[a]_bowden_tube_entry_inside_cover_MMU_x1.stl",
+      "sizeBytes": 57584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10_mmu",
+            "ecas_mmu",
+            "no_collect_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ee0bb05d-ab28-4ae2-8109-dda7aee8e90a",
+      "path": "STLs/Panels/[a]_bowden_tube_entry_inside_cover_x1.stl",
+      "name": "[a]_bowden_tube_entry_inside_cover_x1.stl",
+      "sizeBytes": 54884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10",
+            "ecas",
+            "no_collet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "084e35d8-27a0-4399-b638-efdd255827af",
+      "path": "STLs/Panels/[a]_hex_insert_a_x1.stl",
+      "name": "[a]_hex_insert_a_x1.stl",
+      "sizeBytes": 126584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10_mmu",
+            "ecas_mmu",
+            "no_collect_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dcb8653e-651c-45d9-aa2a-fa0fb123188a",
+      "path": "STLs/Panels/[a]_hex_insert_b_x1.stl",
+      "name": "[a]_hex_insert_b_x1.stl",
+      "sizeBytes": 49484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10_mmu",
+            "ecas_mmu",
+            "no_collect_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "0d226584-f85d-483d-8163-ac5f9ed931e7",
+      "path": "STLs/Panels/[a]_logo_x1.stl",
+      "name": "[a]_logo_x1.stl",
+      "sizeBytes": 2084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10_mmu",
+            "ecas_mmu",
+            "no_collect_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7a4b7f63-255f-4c55-9712-ff5d59a6c5ac",
+      "path": "STLs/Panels/[a]_spool_holder_mount_x1_.stl",
+      "name": "[a]_spool_holder_mount_x1_.stl",
+      "sizeBytes": 1435284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c3fbbed7-4d28-414f-881b-45504a7fd5b0",
+      "path": "STLs/Panels/[a]_twist_lock_key_x50.stl",
+      "name": "[a]_twist_lock_key_x50.stl",
+      "sizeBytes": 120284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "50"
+          ]
+        },
+        "84d6e4bd-0f0c-430b-bab9-989c9dd444e1": {
+          "values": [
+            "twist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "72e480ec-62b7-498f-9877-027c64d3a0d7",
+      "path": "STLs/Panels/[a]_z_cover_a_x2.stl",
+      "name": "[a]_z_cover_a_x2.stl",
+      "sizeBytes": 76584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7092583c-0682-45ba-9093-605122323d0e",
+      "path": "STLs/Panels/[a]_z_cover_b_x2.stl",
+      "name": "[a]_z_cover_b_x2.stl",
+      "sizeBytes": 76584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "94011d79-17f9-4d54-8598-c73c0967bc1d",
+      "path": "STLs/Panels/bottom_hinge_leaf_x1.stl",
+      "name": "bottom_hinge_leaf_x1.stl",
+      "sizeBytes": 45484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "67ec2195-d817-4017-9e53-cb50c9e51092",
+      "path": "STLs/Panels/bottom_left_corner_x1.stl",
+      "name": "bottom_left_corner_x1.stl",
+      "sizeBytes": 36184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8f999294-f76e-4ef3-9c8b-987603f4e79f",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_ECAS_MMU_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_ECAS_MMU_x1.stl",
+      "sizeBytes": 349884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "ecas_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f7390a79-a3b8-4d1d-8a7b-9f7bdda037a0",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_ECAS_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_ECAS_x1.stl",
+      "sizeBytes": 287084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "ecas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c26023b3-06bd-4105-bc35-1e7636b3675e",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_M10_MMU_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_M10_MMU_x1.stl",
+      "sizeBytes": 2463184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "421415b2-1376-4a50-bb32-23edca7bacc2",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_M10_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_M10_x1.stl",
+      "sizeBytes": 2400384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "m10"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6158a3ca-6c43-4bd2-a1f9-555b1c33cc08",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_no_collet_MMU_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_no_collet_MMU_x1.stl",
+      "sizeBytes": 343084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "no_collect_mmu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3c80bd7a-e7ee-46a6-957f-4fde2d2520de",
+      "path": "STLs/Panels/bowden_tube_entry_rear_cover_no_collet_x1.stl",
+      "name": "bowden_tube_entry_rear_cover_no_collet_x1.stl",
+      "sizeBytes": 280284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "c7e4faf5-95e9-46fd-87f6-aa03e66e8001": {
+          "values": [
+            "no_collet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d00a33e1-5c7b-479a-baa6-dca55e7be940",
+      "path": "STLs/Panels/bowden_tube_holder_x2.stl",
+      "name": "bowden_tube_holder_x2.stl",
+      "sizeBytes": 339784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d5b2ec75-4f2a-4758-bda8-b0c029ac2f8d",
+      "path": "STLs/Panels/hinge_barrel_x2.stl",
+      "name": "hinge_barrel_x2.stl",
+      "sizeBytes": 132384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f959c90a-1f14-44d2-a2dd-c80a421c561d",
+      "path": "STLs/Panels/logo_insert_x1.stl",
+      "name": "logo_insert_x1.stl",
+      "sizeBytes": 6984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "01b0464f-a6ce-4774-8653-5bc0074a1149": {
+          "values": [
+            "yes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5d629567-79df-4924-b6c6-74daa57b3a52",
+      "path": "STLs/Panels/screwed_center_panel_clip_x15.stl",
+      "name": "screwed_center_panel_clip_x15.stl",
+      "sizeBytes": 190284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "15"
+          ]
+        }
+      }
+    },
+    {
+      "id": "89c2bf66-a93a-4a74-8fb1-918bee40f119",
+      "path": "STLs/Panels/screwed_corner_panel_clip_x16.stl",
+      "name": "screwed_corner_panel_clip_x16.stl",
+      "sizeBytes": 273784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "16"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1d1a7ec-3faa-4c64-85cc-074e9e738eb0",
+      "path": "STLs/Panels/spool_holder_bar_x1.stl",
+      "name": "spool_holder_bar_x1.stl",
+      "sizeBytes": 1949984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f801af72-bcf9-4897-9540-17ff62e77325",
+      "path": "STLs/Panels/top_hinge_leaf_x1.stl",
+      "name": "top_hinge_leaf_x1.stl",
+      "sizeBytes": 117884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "320db3ba-73b9-4237-8ced-75fa4ebf9764",
+      "path": "STLs/Panels/top_left_corner_x1.stl",
+      "name": "top_left_corner_x1.stl",
+      "sizeBytes": 39084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "22882179-c50b-40d9-ad2d-7780983069aa",
+      "path": "STLs/Panels/twist_lock_center_x15.stl",
+      "name": "twist_lock_center_x15.stl",
+      "sizeBytes": 204584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "15"
+          ]
+        },
+        "84d6e4bd-0f0c-430b-bab9-989c9dd444e1": {
+          "values": [
+            "twist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6cce40ce-2cec-493a-822c-b947e9498a9f",
+      "path": "STLs/Panels/twist_lock_corner_x16.stl",
+      "name": "twist_lock_corner_x16.stl",
+      "sizeBytes": 306184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "16"
+          ]
+        },
+        "84d6e4bd-0f0c-430b-bab9-989c9dd444e1": {
+          "values": [
+            "twist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "55392dfb-a1d0-4f14-9801-45ebe59621b8",
+      "path": "STLs/Panels/z_belt_gap_cover_x4.stl",
+      "name": "z_belt_gap_cover_x4.stl",
+      "sizeBytes": 56284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "id": "161041e8-82fe-497f-9f45-7f763ec9e95e",
+      "path": "STLs/Skirts/120/[a]_fan_grill_120_x2.stl",
+      "name": "[a]_fan_grill_120_x2.stl",
+      "sizeBytes": 199484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a0936a13-3d12-4127-9a78-ca0e5a798e39",
+      "path": "STLs/Skirts/120/fan_mount_120_x2.stl",
+      "name": "fan_mount_120_x2.stl",
+      "sizeBytes": 216584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        }
+      }
+    },
+    {
+      "id": "e9139f85-6670-4bf5-8cdb-8f8ed50804c1",
+      "path": "STLs/Skirts/120/rear skirt inlet adamstech x1.stl",
+      "name": "rear skirt inlet adamstech x1.stl",
+      "sizeBytes": 53884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        },
+        "44666561-df34-46a3-80c5-689361c2872f": {
+          "values": [
+            "adamstech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "82a1c6f9-0ed6-4bca-b70f-cbab65c4e17e",
+      "path": "STLs/Skirts/120/side_skirt_a_120_x2.stl",
+      "name": "side_skirt_a_120_x2.stl",
+      "sizeBytes": 273684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        }
+      }
+    },
+    {
+      "id": "237b0198-4e90-4ed6-aba4-ff1785241aa8",
+      "path": "STLs/Skirts/120/side_skirt_b_120_x2.stl",
+      "name": "side_skirt_b_120_x2.stl",
+      "sizeBytes": 273684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "120"
+          ]
+        }
+      }
+    },
+    {
+      "id": "68b15115-63f4-43ed-808a-1b414a8edf96",
+      "path": "STLs/Skirts/180/G2Z/g2_z_front_rear_skirt_a_x2.stl",
+      "name": "g2_z_front_rear_skirt_a_x2.stl",
+      "sizeBytes": 217084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f9756d88-2631-4aea-9deb-45284bdfdd33",
+      "path": "STLs/Skirts/180/G2Z/g2_z_front_rear_skirt_b_x2.stl",
+      "name": "g2_z_front_rear_skirt_b_x2.stl",
+      "sizeBytes": 217084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a01afd51-b6d3-45d4-a6bc-9314c7d802d0",
+      "path": "STLs/Skirts/180/G2Z/g2_z_side_skirt_a_x2.stl",
+      "name": "g2_z_side_skirt_a_x2.stl",
+      "sizeBytes": 315284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "470fcad3-397d-4e3f-99fa-310839e28526",
+      "path": "STLs/Skirts/180/G2Z/g2_z_side_skirt_b_x2.stl",
+      "name": "g2_z_side_skirt_b_x2.stl",
+      "sizeBytes": 315284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "4bdb7f57-fe59-4711-80a9-4c3d510c3863",
+      "path": "STLs/Skirts/180/[a]_center_fan_skirt_accent_x2.stl",
+      "name": "[a]_center_fan_skirt_accent_x2.stl",
+      "sizeBytes": 18684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b31d0eb7-1cc7-4ce4-9899-8950ba23fac4",
+      "path": "STLs/Skirts/180/[a]_fan_grill_x2.stl",
+      "name": "[a]_fan_grill_x2.stl",
+      "sizeBytes": 295784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aa87293e-4d9d-4358-a0b5-7098361c2cd5",
+      "path": "STLs/Skirts/180/[a]_headless_skirt_accent_x1.stl",
+      "name": "[a]_headless_skirt_accent_x1.stl",
+      "sizeBytes": 27484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "headless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "87c57981-8ba6-446e-9e4c-796e55e3121a",
+      "path": "STLs/Skirts/180/[a]_side_skirt_a_accent_x2.stl",
+      "name": "[a]_side_skirt_a_accent_x2.stl",
+      "sizeBytes": 18184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6a12ddd2-4e7e-4ab3-bedd-9901bef0abe5",
+      "path": "STLs/Skirts/180/[a]_side_skirt_b_accent_x2.stl",
+      "name": "[a]_side_skirt_b_accent_x2.stl",
+      "sizeBytes": 18184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f78b4149-8b3c-4d43-a54b-387558bf0dfd",
+      "path": "STLs/Skirts/180/fan_mount_x2.stl",
+      "name": "fan_mount_x2.stl",
+      "sizeBytes": 344984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        }
+      }
+    },
+    {
+      "id": "594270a7-4796-4a8a-b048-ca069cdd31fb",
+      "path": "STLs/Skirts/180/headless_front_skirt_x1.stl",
+      "name": "headless_front_skirt_x1.stl",
+      "sizeBytes": 1134784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "headless"
+          ]
+        }
+      }
+    },
+    {
+      "id": "92ed75fd-912c-4008-bd51-2389ba9001da",
+      "path": "STLs/Skirts/180/rear_skirt_inlet_adamstech_x1.stl",
+      "name": "rear_skirt_inlet_adamstech_x1.stl",
+      "sizeBytes": 359884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "44666561-df34-46a3-80c5-689361c2872f": {
+          "values": [
+            "adamstech"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8c562bc5-77aa-4c1d-a75c-5b1bbfb4c64e",
+      "path": "STLs/Skirts/180/rear_skirt_inlet_filtered.stl",
+      "name": "rear_skirt_inlet_filtered.stl",
+      "sizeBytes": 334784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "44666561-df34-46a3-80c5-689361c2872f": {
+          "values": [
+            "filtered"
+          ]
+        }
+      }
+    },
+    {
+      "id": "e45b9e7b-565d-4dd1-ac4c-850f47d49bef",
+      "path": "STLs/Skirts/180/side_skirt_a_x2.stl",
+      "name": "side_skirt_a_x2.stl",
+      "sizeBytes": 343284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b6e7667a-99e0-44bf-b23d-a7cf9d6d5efa",
+      "path": "STLs/Skirts/180/side_skirt_b_x2.stl",
+      "name": "side_skirt_b_x2.stl",
+      "sizeBytes": 343184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "0196d0b7-4e06-4007-a2fe-7e4d6e3d2fbd": {
+          "values": [
+            "180"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d68661db-2935-4765-ab02-6ff612073b71",
+      "path": "STLs/Skirts/Displays/TFT35/[a]_accent_a_x1.stl",
+      "name": "[a]_accent_a_x1.stl",
+      "sizeBytes": 38584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "tft35"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f82fe4eb-4976-40df-9da9-2132d0f09cb8",
+      "path": "STLs/Skirts/Displays/TFT35/[a]_accent_b_x1.stl",
+      "name": "[a]_accent_b_x1.stl",
+      "sizeBytes": 38584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "tft35"
+          ]
+        }
+      }
+    },
+    {
+      "id": "de434d1d-5cf2-4fc7-a592-aea5db8b2323",
+      "path": "STLs/Skirts/Displays/TFT35/[a]_bezel_x1.stl",
+      "name": "[a]_bezel_x1.stl",
+      "sizeBytes": 115384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "tft35"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5b0ef646-c64b-4600-a703-865ed4a041a8",
+      "path": "STLs/Skirts/Displays/TFT35/main_housing.stl",
+      "name": "main_housing.stl",
+      "sizeBytes": 421484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "tft35"
+          ]
+        }
+      }
+    },
+    {
+      "id": "4ab3c7e9-f184-4945-bc5e-3ebb457efca0",
+      "path": "STLs/Skirts/Displays/Waveshare43_BTT43/[a]_bezel_x1.stl",
+      "name": "[a]_bezel_x1.stl",
+      "sizeBytes": 54484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "waveshare43"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bd6c8943-cd9a-4b94-ae81-a16cddea48bd",
+      "path": "STLs/Skirts/Displays/Waveshare43_BTT43/[a]_waveshare_display_accent_a_x1.stl",
+      "name": "[a]_waveshare_display_accent_a_x1.stl",
+      "sizeBytes": 39184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "waveshare43"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2d5d6e5f-1199-44df-b077-fbcdb04b03e2",
+      "path": "STLs/Skirts/Displays/Waveshare43_BTT43/[a]_waveshare_display_accent_b_x1.stl",
+      "name": "[a]_waveshare_display_accent_b_x1.stl",
+      "sizeBytes": 39184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "waveshare43"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8cac804a-f1b5-4189-bf13-2205dab3a23a",
+      "path": "STLs/Skirts/Displays/Waveshare43_BTT43/waveshare_btt43_main_housing_x1.stl",
+      "name": "waveshare_btt43_main_housing_x1.stl",
+      "sizeBytes": 198984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "efe8bcb2-90c7-41b5-b604-2b12db9640b3": {
+          "values": [
+            "waveshare43"
+          ]
+        }
+      }
+    },
+    {
+      "id": "acf57f93-944e-4dc4-a978-aa8d6c1ca413",
+      "path": "STLs/Skirts/[a]_keystone_blank_insert_x2.stl",
+      "name": "[a]_keystone_blank_insert_x2.stl",
+      "sizeBytes": 158984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "COSMETIC"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "id": "31b9ba77-a8b9-4255-a239-f3ed5eeb6b46",
+      "path": "STLs/Tools/BedTools/120mm_bed_drill_guide.stl",
+      "name": "120mm_bed_drill_guide.stl",
+      "sizeBytes": 53284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "bed_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "69ed4195-bcdf-43b9-ae8b-5b1dc1d5b525",
+      "path": "STLs/Tools/BedTools/125mm_bed_drill_guide.stl",
+      "name": "125mm_bed_drill_guide.stl",
+      "sizeBytes": 337284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "bed_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "adfcb7b2-b035-4d58-a8d1-319ef251d205",
+      "path": "STLs/Tools/BedTools/130mm_bed_drill_guide.stl",
+      "name": "130mm_bed_drill_guide.stl",
+      "sizeBytes": 324884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "bed_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aab3abc1-5234-4d02-8856-063f1d62d4f5",
+      "path": "STLs/Tools/PanelTools/bottom_panel_jig_a_x1.stl",
+      "name": "bottom_panel_jig_a_x1.stl",
+      "sizeBytes": 380584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "panel_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dd7f9c67-ba5e-4ef2-ab4e-0ad967ec1dc4",
+      "path": "STLs/Tools/PanelTools/bottom_panel_jig_b_x1.stl",
+      "name": "bottom_panel_jig_b_x1.stl",
+      "sizeBytes": 380584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "panel_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5c275227-7a64-45f4-9064-c8a71d481f86",
+      "path": "STLs/Tools/RailTools/mgn9_1515_rail_guide_x2.stl",
+      "name": "mgn9_1515_rail_guide_x2.stl",
+      "sizeBytes": 65884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "rail_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d79727ab-d6c4-4c32-9ab3-5dbe54076916",
+      "path": "STLs/Tools/RailTools/micron_key_rail_alignment_tool_x2.stl",
+      "name": "micron_key_rail_alignment_tool_x2.stl",
+      "sizeBytes": 194084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "rail_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1a37d7c2-222b-4b0f-9452-a50e6303a3db",
+      "path": "STLs/Tools/RailTools/x-rail-jig-x2.stl",
+      "name": "x-rail-jig-x2.stl",
+      "sizeBytes": 128184,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "rail_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "627dcfd1-2e7d-4578-b6df-fa35b27936f2",
+      "path": "STLs/Tools/RailTools/y-rail-tool-180mm-x2.stl",
+      "name": "y-rail-tool-180mm-x2.stl",
+      "sizeBytes": 128884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "rail_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "e894c032-8dc1-432a-81a0-b4501bf3f7df",
+      "path": "STLs/Tools/RailTools/z-rail-jig-x2.stl",
+      "name": "z-rail-jig-x2.stl",
+      "sizeBytes": 142484,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "rail_tools"
+          ]
+        }
+      }
+    },
+    {
+      "id": "15862526-abac-4410-90cd-0c68916e9573",
+      "path": "STLs/Tools/[a]_(optional)_NDDN_single_x150.stl",
+      "name": "[a]_(optional)_NDDN_single_x150.stl",
+      "sizeBytes": 284684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "TOOLS"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "150"
+          ]
+        },
+        "8a01e267-1e50-4827-b68a-4dc192bf2448": {
+          "values": [
+            "nddn"
+          ]
+        }
+      }
+    },
+    {
+      "id": "995615ed-5666-4e5f-958a-b514c52cbfb9",
+      "path": "STLs/Z_Chain/2_hole_chain/[a]_lower_chain_mount_2_hole_x1.stl",
+      "name": "[a]_lower_chain_mount_2_hole_x1.stl",
+      "sizeBytes": 117984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "2_holes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "25073a9a-728c-47f1-9e96-8208f53dd492",
+      "path": "STLs/Z_Chain/2_hole_chain/[a]_m12_umbilical_z_chain_2_hole_x1.stl",
+      "name": "[a]_m12_umbilical_z_chain_2_hole_x1.stl",
+      "sizeBytes": 570584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "2_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "m12"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3d56683e-9ad1-45c2-ba63-5501116b0d85",
+      "path": "STLs/Z_Chain/2_hole_chain/[a]_pg7_umbilical_z_chain_2_hole_x1.stl",
+      "name": "[a]_pg7_umbilical_z_chain_2_hole_x1.stl",
+      "sizeBytes": 536784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "2_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "pg7"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dc43542f-8abb-4ff7-9316-7a1ea590892d",
+      "path": "STLs/Z_Chain/2_hole_chain/[a]_pg9_umbilical_z_chain_2_hole_x1.stl",
+      "name": "[a]_pg9_umbilical_z_chain_2_hole_x1.stl",
+      "sizeBytes": 1238584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "2_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "pg9"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a11e0575-c591-456b-9479-c98ac194c2d8",
+      "path": "STLs/Z_Chain/3_hole_chain/[a]_lower_chain_mount_3_hole_x1_.stl",
+      "name": "[a]_lower_chain_mount_3_hole_x1_.stl",
+      "sizeBytes": 148984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "3_holes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2289c794-1d2a-4f3f-ab75-6482e4ad67b1",
+      "path": "STLs/Z_Chain/3_hole_chain/[a]_m12_umbilical_z_chain_3_hole_x1.stl",
+      "name": "[a]_m12_umbilical_z_chain_3_hole_x1.stl",
+      "sizeBytes": 601584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "3_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "m12"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5b701363-e55e-4361-9fc8-07501eeaa941",
+      "path": "STLs/Z_Chain/3_hole_chain/[a]_pg7_umbilical_z_chain_3_hole_x1.stl",
+      "name": "[a]_pg7_umbilical_z_chain_3_hole_x1.stl",
+      "sizeBytes": 567784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "3_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "pg7"
+          ]
+        }
+      }
+    },
+    {
+      "id": "964efb80-4f54-4951-882b-b808f85cde78",
+      "path": "STLs/Z_Chain/3_hole_chain/[a]_pg9_umbilical_z_chain_3_hole_x1.stl",
+      "name": "[a]_pg9_umbilical_z_chain_3_hole_x1.stl",
+      "sizeBytes": 1269584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        },
+        "baddec88-7f5d-4d08-9083-0c5a2347719b": {
+          "values": [
+            "3_holes"
+          ]
+        },
+        "3d746645-df6b-4252-b50c-6016bac636dd": {
+          "values": [
+            "pg9"
+          ]
+        }
+      }
+    },
+    {
+      "id": "8d616e68-395f-4a9f-abd5-a682fa1f4337",
+      "path": "STLs/Z_Chain/[a]_z_chain_guide_with_thermistor_x1.stl",
+      "name": "[a]_z_chain_guide_with_thermistor_x1.stl",
+      "sizeBytes": 92384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2c2da9c8-e99d-4f49-a47e-3086b89e9ef5",
+      "path": "STLs/Z_Drive/G2Z/[a]_g2_z_drive_mount_a_x2.stl",
+      "name": "[a]_g2_z_drive_mount_a_x2.stl",
+      "sizeBytes": 426584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aae4c972-5e1b-48e8-9083-7b0a24caddb2",
+      "path": "STLs/Z_Drive/G2Z/[a]_g2_z_drive_mount_b_x2.stl",
+      "name": "[a]_g2_z_drive_mount_b_x2.stl",
+      "sizeBytes": 426784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "22affafb-340b-4e3a-828f-f821b63f7f11",
+      "path": "STLs/Z_Drive/G2Z/g2_z_skirt_corner_a_x2.stl",
+      "name": "g2_z_skirt_corner_a_x2.stl",
+      "sizeBytes": 437284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "d0ceda53-5762-4fdc-af44-c97182f82856",
+      "path": "STLs/Z_Drive/G2Z/g2_z_skirt_corner_b_x2.stl",
+      "name": "g2_z_skirt_corner_b_x2.stl",
+      "sizeBytes": 437284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "29fa693d-f8b2-4347-9b4a-dc31bfdc4dd9",
+      "path": "STLs/Z_Drive/G2Z/g2_z_spacer_plate_a_x2.stl",
+      "name": "g2_z_spacer_plate_a_x2.stl",
+      "sizeBytes": 569884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5ec9277d-6737-44da-9b5f-d4149be2cabc",
+      "path": "STLs/Z_Drive/G2Z/g2_z_spacer_plate_b_x2.stl",
+      "name": "g2_z_spacer_plate_b_x2.stl",
+      "sizeBytes": 569884,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "g2z"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bc1b1cee-35b3-45c9-a3c0-16edce2cdf52",
+      "path": "STLs/Z_Drive/[a]_64t_hubbed_gear_x4.stl",
+      "name": "[a]_64t_hubbed_gear_x4.stl",
+      "sizeBytes": 1483684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "47aefe29-8d7c-4e12-8179-fd9a4cf26eba",
+      "path": "STLs/Z_Drive/[a]_foot_mount_a_x2.stl",
+      "name": "[a]_foot_mount_a_x2.stl",
+      "sizeBytes": 117784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "44573811-75f6-4106-8786-46003cc21015": {
+          "values": [
+            "rubber_feet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c957a28f-a251-4a8b-a868-cad68276f8fb",
+      "path": "STLs/Z_Drive/[a]_foot_mount_b_x2.stl",
+      "name": "[a]_foot_mount_b_x2.stl",
+      "sizeBytes": 117784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "44573811-75f6-4106-8786-46003cc21015": {
+          "values": [
+            "rubber_feet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b934aa4e-fa4a-4145-90fd-c0b6e13cedb2",
+      "path": "STLs/Z_Drive/[a]_hula_foot_mount_a_x2.stl",
+      "name": "[a]_hula_foot_mount_a_x2.stl",
+      "sizeBytes": 122284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "44573811-75f6-4106-8786-46003cc21015": {
+          "values": [
+            "hula_feet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "73f3bf32-9d44-44aa-b1e2-78c8b1b25410",
+      "path": "STLs/Z_Drive/[a]_hula_foot_mount_b_x2.stl",
+      "name": "[a]_hula_foot_mount_b_x2.stl",
+      "sizeBytes": 122284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "44573811-75f6-4106-8786-46003cc21015": {
+          "values": [
+            "hula_feet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5c4566d2-14d1-4070-9c49-3a0db04b17bc",
+      "path": "STLs/Z_Drive/[a]_nema_14_motor_mount_x4.stl",
+      "name": "[a]_nema_14_motor_mount_x4.stl",
+      "sizeBytes": 370784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_14_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9a8e537f-3e59-47a6-be2b-de7ad3d19e60",
+      "path": "STLs/Z_Drive/[a]_nema_17_motor_mount_x4.stl",
+      "name": "[a]_nema_17_motor_mount_x4.stl",
+      "sizeBytes": 369984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_17",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "681bb88f-c4ba-4cd3-91d5-0d921b3ee040",
+      "path": "STLs/Z_Drive/[a]_shaft_assembly_cover_a_x2.stl",
+      "name": "[a]_shaft_assembly_cover_a_x2.stl",
+      "sizeBytes": 372284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dba1b41e-2953-47a4-9974-8e9b6f3eb96a",
+      "path": "STLs/Z_Drive/[a]_shaft_assembly_cover_b_x2.stl",
+      "name": "[a]_shaft_assembly_cover_b_x2.stl",
+      "sizeBytes": 372284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1c599ac-5c9c-4580-bfcb-714a1d98bcdf",
+      "path": "STLs/Z_Drive/main_body_a_x2.stl",
+      "name": "main_body_a_x2.stl",
+      "sizeBytes": 1137784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cd7cbe76-a8f4-48b4-8e00-7f5c9a9e2c78",
+      "path": "STLs/Z_Drive/main_body_b_x2.stl",
+      "name": "main_body_b_x2.stl",
+      "sizeBytes": 1137784,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "4e884d43-3bed-491b-b0a5-e4ad6c0daf71",
+      "path": "STLs/Z_Drive/tensioner_housing_a_x2.stl",
+      "name": "tensioner_housing_a_x2.stl",
+      "sizeBytes": 513384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7bbc66c8-184a-4ad2-a2f5-26b02efb3c65",
+      "path": "STLs/Z_Drive/tensioner_housing_b_x2.stl",
+      "name": "tensioner_housing_b_x2.stl",
+      "sizeBytes": 513384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "3c90d301-14f2-49e6-9122-125fabf5a0fd": {
+          "values": [
+            "nema_14",
+            "nema_17",
+            "nema_14_metal",
+            "nema_17_metal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "a0181105-745f-4151-af87-940ca8e93aa5",
+      "path": "STLs/Z_Idlers/BearingStacks/[a]_z_belt_clamp_mirror_x2.stl",
+      "name": "[a]_z_belt_clamp_mirror_x2.stl",
+      "sizeBytes": 277284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "bearing_stacks"
+          ]
+        }
+      }
+    },
+    {
+      "id": "c6b1ed1d-8b5a-4121-bf86-270262a9ccf3",
+      "path": "STLs/Z_Idlers/BearingStacks/[a]_z_belt_clamp_x2.stl",
+      "name": "[a]_z_belt_clamp_x2.stl",
+      "sizeBytes": 277284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "2"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "bearing_stacks"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3b33655b-5ff0-4224-94e5-05caa6964130",
+      "path": "STLs/Z_Idlers/BearingStacks/[a]_z_idler_bearing_stack_pinned_x4.stl",
+      "name": "[a]_z_idler_bearing_stack_pinned_x4.stl",
+      "sizeBytes": 92284,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "bearing_stacks_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "0a171590-6c92-497a-b1f2-179b7515f283",
+      "path": "STLs/Z_Idlers/BearingStacks/[a]_z_idler_carrier_bearing_stacks_x4.stl",
+      "name": "[a]_z_idler_carrier_bearing_stacks_x4.stl",
+      "sizeBytes": 197984,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "bearing_stacks"
+          ]
+        }
+      }
+    },
+    {
+      "id": "476cc766-ddaf-47c4-90f2-c2d529252676",
+      "path": "STLs/Z_Idlers/LiveIdlers/[a]_z_live_idler_pulley_x4.stl",
+      "name": "[a]_z_live_idler_pulley_x4.stl",
+      "sizeBytes": 157584,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "live_idlers"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2ce33d5c-062f-4f15-8e1c-7276f7db4520",
+      "path": "STLs/Z_Idlers/[a]_z_idler_carrier_x4.stl",
+      "name": "[a]_z_idler_carrier_x4.stl",
+      "sizeBytes": 130384,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "stock"
+          ]
+        }
+      }
+    },
+    {
+      "id": "145e102e-98e0-4931-b295-aba32fededfc",
+      "path": "STLs/Z_Idlers/[a]_z_idler_toothed_pulley_pinned_x4.stl",
+      "name": "[a]_z_idler_toothed_pulley_pinned_x4.stl",
+      "sizeBytes": 123084,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "ACCENT"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        },
+        "065dc716-58f9-4bdc-bdec-d07c5c3b2b56": {
+          "values": [
+            "stock_pin"
+          ]
+        }
+      }
+    },
+    {
+      "id": "80ea520e-fa5d-434d-a015-9ea2d38fba3c",
+      "path": "STLs/Z_Idlers/idler_body_x4.stl",
+      "name": "idler_body_x4.stl",
+      "sizeBytes": 212684,
+      "props": {
+        "a01b7b2c-b10f-4b36-8bd6-4149b83cec6b": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "c333c405-079b-4d71-bf8a-d81a643ff26a": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "008ea6d2-784a-42c7-a500-7b7af8fdc698": {
+          "values": [
+            "4"
+          ]
+        }
+      }
+    }
+  ]
+}
