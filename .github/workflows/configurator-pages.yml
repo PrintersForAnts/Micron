@@ -42,6 +42,15 @@ jobs:
           mkdir _site
           cp -r configurator STLs _site/
           cp website/_micron/index.html _site/index.html
+      # Gives the configurator the look of the website. configurator/ itself is left alone.
+      - name: Match the configurator to the website
+        run: |
+          look=website/_micron
+          app=_site/configurator
+          cp $look/configurator.css $app/website.css
+          sed -i -e '/<link rel="icon"/d' -e "/<\/title>/r $look/configurator-head.html" -e "/<body>/r $look/configurator-nav.html" $app/index.html
+          jq --slurpfile look $look/configurator-style.json '.style += $look[0]' configurator/config.json > $app/config.json
+          grep -q website.css $app/index.html && grep -q pfa-nav $app/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
