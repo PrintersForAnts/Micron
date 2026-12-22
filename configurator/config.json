@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T16:35:29.427Z",
+  "generatedAt": "2026-12-22T17:10:31.878Z",
   "sourceCommit": "f7850015f53b89d88ca2ee9ae72b1e90f8f30ee5",
   "project": {
     "slug": "micron",
@@ -405,6 +405,7 @@
         {
           "value": "nema_17",
           "title": "Nema 17",
+          "description": "LDO and Formbot kits use this one",
           "selectableIfEmpty": false
         },
         {
@@ -957,6 +958,11 @@
       "name": "Octopus_2pc.stl",
       "sizeBytes": 1604684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -985,6 +991,12 @@
       "name": "Leviathan_2pc.stl",
       "sizeBytes": 1402284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1013,6 +1025,11 @@
       "name": "Monster8_2pc.stl",
       "sizeBytes": 1632084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1092,6 +1109,12 @@
       "name": "UHP_200_din_bracket_x2.stl",
       "sizeBytes": 139684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1176,6 +1199,11 @@
       "name": "120_m2_nut_adapter_x6.stl",
       "sizeBytes": 97884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1266,6 +1294,12 @@
       "name": "[a]_y_endstop_sensorless_plug_x1.stl",
       "sizeBytes": 1484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1340,6 +1374,11 @@
       "name": "a_drive_lower_x1.stl",
       "sizeBytes": 424884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1420,6 +1459,11 @@
       "name": "a_drive_upper_x1.stl",
       "sizeBytes": 448584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1500,6 +1544,11 @@
       "name": "b_drive_lower_x1.stl",
       "sizeBytes": 430284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1580,6 +1629,11 @@
       "name": "b_drive_upper_x1.stl",
       "sizeBytes": 442184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1620,6 +1674,12 @@
       "name": "[a]_double_shear_a_drive_x1.stl",
       "sizeBytes": 207584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1648,6 +1708,12 @@
       "name": "[a]_double_shear_b_drive_x1.stl",
       "sizeBytes": 207584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1676,6 +1742,12 @@
       "name": "ab_drive_twist_lock_bearing_retainer_x2.stl",
       "sizeBytes": 170484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1760,6 +1832,12 @@
       "name": "[a]_idler_carrier_pinned_x2.stl",
       "sizeBytes": 113684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1788,6 +1866,12 @@
       "name": "[a]_idler_carrier_x2.stl",
       "sizeBytes": 121484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1867,6 +1951,12 @@
       "name": "[a]_x_endstop_sensorless_bumper_x1.stl",
       "sizeBytes": 76584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2091,6 +2181,12 @@
       "name": "[a]_printed_spacer_x2.stl",
       "sizeBytes": 98984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2119,6 +2215,12 @@
       "name": "xy_joint_lower_left_live_idlers_x1.stl",
       "sizeBytes": 554884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2147,6 +2249,12 @@
       "name": "xy_joint_lower_right_live_idlers_x1.stl",
       "sizeBytes": 623284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2175,6 +2283,12 @@
       "name": "xy_joint_upper_left_live_idlers_x1.stl",
       "sizeBytes": 413284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2203,6 +2317,12 @@
       "name": "xy_joint_upper_right_live_idlers_x1.stl",
       "sizeBytes": 371884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2231,6 +2351,12 @@
       "name": "xy_joint_lower_left_pinned_x1.stl",
       "sizeBytes": 493584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2259,6 +2385,11 @@
       "name": "xy_joint_lower_left_x1.stl",
       "sizeBytes": 525484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2287,6 +2418,12 @@
       "name": "xy_joint_lower_right_pinned_x1.stl",
       "sizeBytes": 487684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2315,6 +2452,11 @@
       "name": "xy_joint_lower_right_x1.stl",
       "sizeBytes": 520684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2343,6 +2485,12 @@
       "name": "xy_joint_upper_left_pinned_x1.stl",
       "sizeBytes": 347484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2371,6 +2519,11 @@
       "name": "xy_joint_upper_left_x1.stl",
       "sizeBytes": 362584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2399,6 +2552,12 @@
       "name": "xy_joint_upper_right_pinned_x1.stl",
       "sizeBytes": 316584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2427,6 +2586,11 @@
       "name": "xy_joint_upper_right_x1.stl",
       "sizeBytes": 330984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2478,6 +2642,13 @@
       "name": "[a]_rigid_z_joints_x4.stl",
       "sizeBytes": 370084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2506,6 +2677,12 @@
       "name": "[a]_z_joint_KGLM_x4.stl",
       "sizeBytes": 245684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -3513,7 +3690,8 @@
             "m10_mmu",
             "ecas_mmu",
             "no_collect_mmu"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -3523,6 +3701,11 @@
       "name": "[a]_bowden_tube_entry_inside_cover_x1.stl",
       "sizeBytes": 54884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3573,7 +3756,8 @@
             "m10_mmu",
             "ecas_mmu",
             "no_collect_mmu"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -3603,7 +3787,8 @@
             "m10_mmu",
             "ecas_mmu",
             "no_collect_mmu"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -3638,7 +3823,8 @@
             "m10_mmu",
             "ecas_mmu",
             "no_collect_mmu"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -3792,6 +3978,11 @@
       "name": "bowden_tube_entry_rear_cover_ECAS_MMU_x1.stl",
       "sizeBytes": 349884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3820,6 +4011,11 @@
       "name": "bowden_tube_entry_rear_cover_ECAS_x1.stl",
       "sizeBytes": 287084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3848,6 +4044,12 @@
       "name": "bowden_tube_entry_rear_cover_M10_MMU_x1.stl",
       "sizeBytes": 2463184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3876,6 +4078,11 @@
       "name": "bowden_tube_entry_rear_cover_M10_x1.stl",
       "sizeBytes": 2400384,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3904,6 +4111,11 @@
       "name": "bowden_tube_entry_rear_cover_no_collet_MMU_x1.stl",
       "sizeBytes": 343084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3932,6 +4144,11 @@
       "name": "bowden_tube_entry_rear_cover_no_collet_x1.stl",
       "sizeBytes": 280284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4027,7 +4244,8 @@
             "ecas_mmu",
             "m10_mmu",
             "no_collect_mmu"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -4243,6 +4461,11 @@
       "name": "[a]_fan_grill_120_x2.stl",
       "sizeBytes": 199484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4271,6 +4494,11 @@
       "name": "fan_mount_120_x2.stl",
       "sizeBytes": 216584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4299,6 +4527,11 @@
       "name": "rear skirt inlet adamstech x1.stl",
       "sizeBytes": 53884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -4332,6 +4565,11 @@
       "name": "side_skirt_a_120_x2.stl",
       "sizeBytes": 273684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4360,6 +4598,11 @@
       "name": "side_skirt_b_120_x2.stl",
       "sizeBytes": 273684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4388,6 +4631,11 @@
       "name": "g2_z_front_rear_skirt_a_x2.stl",
       "sizeBytes": 217084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4421,6 +4669,11 @@
       "name": "g2_z_front_rear_skirt_b_x2.stl",
       "sizeBytes": 217084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4454,6 +4707,11 @@
       "name": "g2_z_side_skirt_a_x2.stl",
       "sizeBytes": 315284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4487,6 +4745,11 @@
       "name": "g2_z_side_skirt_b_x2.stl",
       "sizeBytes": 315284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4721,6 +4984,13 @@
       "name": "rear_skirt_inlet_adamstech_x1.stl",
       "sizeBytes": 359884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -4754,6 +5024,11 @@
       "name": "rear_skirt_inlet_filtered.stl",
       "sizeBytes": 334784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -4813,7 +5088,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -4849,7 +5125,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -4859,6 +5136,12 @@
       "name": "[a]_accent_a_x1.stl",
       "sizeBytes": 38584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4887,6 +5170,12 @@
       "name": "[a]_accent_b_x1.stl",
       "sizeBytes": 38584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4915,6 +5204,12 @@
       "name": "[a]_bezel_x1.stl",
       "sizeBytes": 115384,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4943,6 +5238,12 @@
       "name": "main_housing.stl",
       "sizeBytes": 421484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4971,6 +5272,12 @@
       "name": "[a]_bezel_x1.stl",
       "sizeBytes": 54484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -4999,6 +5306,12 @@
       "name": "[a]_waveshare_display_accent_a_x1.stl",
       "sizeBytes": 39184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -5027,6 +5340,12 @@
       "name": "[a]_waveshare_display_accent_b_x1.stl",
       "sizeBytes": 39184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -5055,6 +5374,12 @@
       "name": "waveshare_btt43_main_housing_x1.stl",
       "sizeBytes": 198984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -5106,6 +5431,11 @@
       "name": "120mm_bed_drill_guide.stl",
       "sizeBytes": 53284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "TOOLS"
@@ -5134,6 +5464,11 @@
       "name": "125mm_bed_drill_guide.stl",
       "sizeBytes": 337284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "TOOLS"
@@ -5162,6 +5497,11 @@
       "name": "130mm_bed_drill_guide.stl",
       "sizeBytes": 324884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "TOOLS"
@@ -5190,6 +5530,11 @@
       "name": "bottom_panel_jig_a_x1.stl",
       "sizeBytes": 380584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "TOOLS"
@@ -5218,6 +5563,11 @@
       "name": "bottom_panel_jig_b_x1.stl",
       "sizeBytes": 380584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "TOOLS"
@@ -5414,6 +5764,12 @@
       "name": "[a]_lower_chain_mount_2_hole_x1.stl",
       "sizeBytes": 117984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5442,6 +5798,11 @@
       "name": "[a]_m12_umbilical_z_chain_2_hole_x1.stl",
       "sizeBytes": 570584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5475,6 +5836,12 @@
       "name": "[a]_pg7_umbilical_z_chain_2_hole_x1.stl",
       "sizeBytes": 536784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5508,6 +5875,11 @@
       "name": "[a]_pg9_umbilical_z_chain_2_hole_x1.stl",
       "sizeBytes": 1238584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5541,6 +5913,12 @@
       "name": "[a]_lower_chain_mount_3_hole_x1_.stl",
       "sizeBytes": 148984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5569,6 +5947,11 @@
       "name": "[a]_m12_umbilical_z_chain_3_hole_x1.stl",
       "sizeBytes": 601584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5602,6 +5985,12 @@
       "name": "[a]_pg7_umbilical_z_chain_3_hole_x1.stl",
       "sizeBytes": 567784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5635,6 +6024,11 @@
       "name": "[a]_pg9_umbilical_z_chain_3_hole_x1.stl",
       "sizeBytes": 1269584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5691,6 +6085,11 @@
       "name": "[a]_g2_z_drive_mount_a_x2.stl",
       "sizeBytes": 426584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5719,6 +6118,11 @@
       "name": "[a]_g2_z_drive_mount_b_x2.stl",
       "sizeBytes": 426784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5747,6 +6151,11 @@
       "name": "g2_z_skirt_corner_a_x2.stl",
       "sizeBytes": 437284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5775,6 +6184,11 @@
       "name": "g2_z_skirt_corner_b_x2.stl",
       "sizeBytes": 437284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5803,6 +6217,11 @@
       "name": "g2_z_spacer_plate_a_x2.stl",
       "sizeBytes": 569884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5831,6 +6250,11 @@
       "name": "g2_z_spacer_plate_b_x2.stl",
       "sizeBytes": 569884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5859,6 +6283,11 @@
       "name": "[a]_64t_hubbed_gear_x4.stl",
       "sizeBytes": 1483684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5944,6 +6373,11 @@
       "name": "[a]_hula_foot_mount_a_x2.stl",
       "sizeBytes": 122284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -5972,6 +6406,11 @@
       "name": "[a]_hula_foot_mount_b_x2.stl",
       "sizeBytes": 122284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6000,6 +6439,11 @@
       "name": "[a]_nema_14_motor_mount_x4.stl",
       "sizeBytes": 370784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6079,7 +6523,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6110,7 +6555,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6141,7 +6587,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6172,7 +6619,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6203,7 +6651,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6234,7 +6683,8 @@
             "nema_17",
             "nema_14_metal",
             "nema_17_metal"
-          ]
+          ],
+          "excludeFromDistinctSelection": true
         }
       }
     },
@@ -6244,6 +6694,11 @@
       "name": "[a]_z_belt_clamp_mirror_x2.stl",
       "sizeBytes": 277284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6272,6 +6727,11 @@
       "name": "[a]_z_belt_clamp_x2.stl",
       "sizeBytes": 277284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6300,6 +6760,11 @@
       "name": "[a]_z_idler_bearing_stack_pinned_x4.stl",
       "sizeBytes": 92284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6328,6 +6793,11 @@
       "name": "[a]_z_idler_carrier_bearing_stacks_x4.stl",
       "sizeBytes": 197984,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6356,6 +6826,11 @@
       "name": "[a]_z_live_idler_pulley_x4.stl",
       "sizeBytes": 157584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6384,6 +6859,11 @@
       "name": "[a]_z_idler_carrier_x4.stl",
       "sizeBytes": 130384,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -6412,6 +6892,12 @@
       "name": "[a]_z_idler_toothed_pulley_pinned_x4.stl",
       "sizeBytes": 123084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
