@@ -1,6 +1,6 @@
 name: Publish configurator
 
-# Publishes only configurator/ and STLs/ to GitHub Pages. The whole repository is over the
+# Publishes the Micron home page, configurator/ and STLs/ to GitHub Pages. The whole repository is over the
 # 1 GB Pages limit. The page is served at https://<owner>.github.io/<repo>/configurator/
 on:
   push:
@@ -32,10 +32,16 @@ jobs:
           sparse-checkout: |
             configurator
             STLs
+      # The Micron home page is kept in the website repository
+      - uses: actions/checkout@v7
+        with:
+          repository: PrintersForAnts/PrintersForAnts.github.io
+          path: website
       - name: Collect the site
         run: |
           mkdir _site
           cp -r configurator STLs _site/
+          cp website/_micron/index.html _site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
