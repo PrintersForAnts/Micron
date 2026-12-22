@@ -1,7 +1,7 @@
 ## Micron R1
 ![Rendering of a Micron build](https://github.com/user-attachments/assets/10e4061b-a2dd-4d93-bba7-cf4b91859f6a)
 
-# [Printed Part Configurator](https://micron.wizards-enclave.net/) 
+# [Printed Part Configurator](https://printersforants.github.io/Micron/configurator ) 
 <p align="center">
   <a aria-label="Stars" href="https://github.com/PrintersForAnts/Micron/stargazers">
     <img src="https://img.shields.io/github/stars/PrintersForAnts/Micron?style=for-the-badge&logo=github&logoColor=%2344d62c&labelColor=%2363666a&color=%2344d62c""></a> &nbsp;
