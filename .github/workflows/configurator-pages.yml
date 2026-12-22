@@ -8,6 +8,7 @@ on:
     paths:
       - 'configurator/**'
       - 'STLs/**'
+      - 'Mods/**'
       - '.github/workflows/configurator-pages.yml'
   workflow_dispatch:
 
@@ -32,6 +33,10 @@ jobs:
           sparse-checkout: |
             configurator
             STLs
+            Mods
+          # History without the old files, for the date on each mod
+          fetch-depth: 0
+          filter: blob:none
       # The Micron home page is kept in the website repository
       - uses: actions/checkout@v7
         with:
@@ -51,6 +56,11 @@ jobs:
           sed -i -e '/<link rel="icon"/d' -e "/<\/title>/r $look/configurator-head.html" -e "/<body>/r $look/configurator-nav.html" $app/index.html
           jq --slurpfile look $look/configurator-style.json '.style += $look[0]' configurator/config.json > $app/config.json
           grep -q website.css $app/index.html && grep -q pfa-nav $app/index.html
+      - name: Build the mods page
+        run: |
+          python3 -m venv /tmp/py
+          /tmp/py/bin/pip install -q markdown==3.11 nh3==0.3.8 numpy pillow
+          /tmp/py/bin/python website/_micron/mods/build.py . _site/mods
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
