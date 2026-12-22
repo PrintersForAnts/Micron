@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T15:05:24.682Z",
+  "generatedAt": "2026-12-22T16:31:52.833Z",
   "sourceCommit": "f7850015f53b89d88ca2ee9ae72b1e90f8f30ee5",
   "project": {
     "slug": "micron",
@@ -18,7 +18,7 @@
     "selectorItemSelectedColor": "#e1261c",
     "selectorItemSelectedTitleColor": "#ffffff",
     "selectorItemSelectedDescriptionColor": "#ffffff",
-    "footerHtml": null,
+    "footerHtml": "<p>Building from a kit? Get every part in one click: <a rel=\"noopener noreferrer\" href=\"https://printersforants.github.io/Micron/configurator/#1&amp;kit-specific=ldo&amp;functionality=FUNCTIONAL,OPTIONAL,COSMETIC,TOOLS&amp;controller-mounts=ldo_leviathan&amp;skirt-size=180&amp;inlet=adamstech&amp;psu-mounts=lcp300&amp;z-drives=nema_17&amp;feet=rubber_feet&amp;z-joint=rigid&amp;ab-drives-shear=double_shear&amp;ab-drive-bearings-shaft=m3_pin&amp;front-idlers=pinned&amp;front-idler-logo=no&amp;xy-joints=live_idlers&amp;endstops=sensorless&amp;chain-holes=2_holes&amp;umbilical-gland=pg7&amp;probes=klicky_wired_mount&amp;z-idlers=stock_pin&amp;optional-parts=filter,handle,bedfans&amp;reverse-bowden=m10_mmu&amp;panel-clips=twist&amp;display=waveshare43&amp;tools=rail_tools,nddn&amp;$at=$summary\">LDO kit</a> | <a rel=\"noopener noreferrer\" href=\"https://printersforants.github.io/Micron/configurator/#1&amp;kit-specific=formbot&amp;functionality=FUNCTIONAL,OPTIONAL,COSMETIC,TOOLS&amp;controller-mounts=btt_manta&amp;skirt-size=180&amp;inlet=adamstech&amp;psu-mounts=uhp_200&amp;z-drives=nema_17&amp;feet=rubber_feet&amp;z-joint=kglm&amp;ab-drives-shear=stock&amp;ab-drive-bearings-shaft=m3_pin&amp;front-idlers=stock&amp;front-idler-logo=no&amp;xy-joints=m3_pin&amp;endstops=df2&amp;chain-holes=3_holes&amp;umbilical-gland=pg7&amp;probes=klicky_pcb&amp;z-idlers=stock_pin&amp;optional-parts=filter,handle,bedfans&amp;reverse-bowden=m10_mmu&amp;panel-clips=twist&amp;display=tft35&amp;tools=rail_tools,nddn&amp;$at=$summary\">Formbot kit</a></p>",
     "footerColor": "#8b929b",
     "accentColor": "#00ff00",
     "surfaceColor": "#15171a",
@@ -166,6 +166,32 @@
     }
   ],
   "definitions": [
+    {
+      "id": "fba2279a-871c-4294-85ed-e824c26ba796",
+      "key": "kit-specific",
+      "title": "Kit specific parts",
+      "description": "Bought an LDO or Formbot kit? Skip the questions: use the kit links at the bottom of this page to get every part in one click.",
+      "propertyType": "DEPENDENCY",
+      "validationType": "CHOOSE_ONE",
+      "values": [
+        {
+          "value": "none",
+          "title": "Self-Sourced",
+          "description": "Your parts are self-sourced",
+          "selectableIfEmpty": true
+        },
+        {
+          "value": "ldo",
+          "title": "LDO",
+          "selectableIfEmpty": false
+        },
+        {
+          "value": "formbot",
+          "title": "Formbot-3D",
+          "selectableIfEmpty": false
+        }
+      ]
+    },
     {
       "id": "9896351b-2dd0-4f86-b3d2-72929b08a3b7",
       "key": "functionality",
@@ -865,27 +891,6 @@
           "selectableIfEmpty": false
         }
       ]
-    },
-    {
-      "id": "fba2279a-871c-4294-85ed-e824c26ba796",
-      "key": "kit-specific",
-      "title": "Kit specific parts",
-      "description": "Parts specific to a hardware kit you bought",
-      "propertyType": "DEPENDENCY",
-      "validationType": "CHOOSE_ONE",
-      "values": [
-        {
-          "value": "none",
-          "title": "None",
-          "description": "Your parts are self-sourced",
-          "selectableIfEmpty": true
-        },
-        {
-          "value": "ldo",
-          "title": "LDO",
-          "selectableIfEmpty": false
-        }
-      ]
     }
   ],
   "parts": [
@@ -918,6 +923,12 @@
       "name": "Manta_M8P_2pc.stl",
       "sizeBytes": 1477584,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1030,53 +1041,24 @@
       "name": "Raspberry_Pi.stl",
       "sizeBytes": 1111384,
       "props": {
-        "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
-          "values": [
-            "FUNCTIONAL"
-          ]
-        },
-        "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
-          "values": [
-            "PRIMARY"
-          ]
-        },
-        "931a2c83-a6e7-407c-9b27-81188e4e791f": {
-          "values": [
-            "1"
-          ]
-        }
-      }
-    },
-    {
-      "id": "181bdbf9-f8c7-4cb7-b8c0-9dc64aa34ac5",
-      "path": "STLs/Electronics/Controller_Mounts/PI/Raspberry_Pi_2clip.stl",
-      "name": "Raspberry_Pi_2clip.stl",
-      "sizeBytes": 1579484,
-      "props": {
-        "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
-          "values": [
-            "FUNCTIONAL"
-          ]
-        },
-        "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
-          "values": [
-            "PRIMARY"
-          ]
-        },
-        "931a2c83-a6e7-407c-9b27-81188e4e791f": {
-          "values": [
-            "1"
-          ]
-        },
-        "4a8b4f30-b1f6-4a51-95c6-74f318a99d66": {
-          "values": [
-            "btt_octopus",
-            "mks_monster"
-          ]
-        },
         "fba2279a-871c-4294-85ed-e824c26ba796": {
           "values": [
             "none"
+          ]
+        },
+        "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
+          "values": [
+            "FUNCTIONAL"
+          ]
+        },
+        "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
+          "values": [
+            "PRIMARY"
+          ]
+        },
+        "931a2c83-a6e7-407c-9b27-81188e4e791f": {
+          "values": [
+            "1"
           ]
         }
       }
@@ -1138,6 +1120,11 @@
       "name": "WAGO_221-413_1515_x1.stl",
       "sizeBytes": 83184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1161,6 +1148,11 @@
       "name": "WAGO_221-413_din_clip_x1.stl",
       "sizeBytes": 136184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1212,6 +1204,11 @@
       "name": "180_long_m2_nut_adapter_x6.stl",
       "sizeBytes": 140884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -1240,6 +1237,12 @@
       "name": "[a]_1515_angled_bracket_x4.stl",
       "sizeBytes": 183784,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2004,6 +2007,11 @@
       "name": "bottom_brace_x1.stl",
       "sizeBytes": 119484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2630,6 +2638,11 @@
       "name": "bed_aux_umbilical_mount_x1.stl",
       "sizeBytes": 106684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2643,11 +2656,6 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "1"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -2658,6 +2666,11 @@
       "name": "cob_1515_150_mount_x1.stl",
       "sizeBytes": 38484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2672,11 +2685,6 @@
           "values": [
             "1"
           ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
-          ]
         }
       }
     },
@@ -2686,6 +2694,11 @@
       "name": "ldo_lcp300_psu_mount_din_clip_x2.stl",
       "sizeBytes": 61484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2705,11 +2718,6 @@
           "values": [
             "lcp300"
           ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
-          ]
         }
       }
     },
@@ -2719,6 +2727,11 @@
       "name": "ldo_lcp300_psu_mount_x1.stl",
       "sizeBytes": 352684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2738,11 +2751,6 @@
           "values": [
             "lcp300"
           ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
-          ]
         }
       }
     },
@@ -2752,6 +2760,11 @@
       "name": "led_pcb_1515_mount_x1.stl",
       "sizeBytes": 119484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2765,11 +2778,6 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "1"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -2780,6 +2788,11 @@
       "name": "nh36_usb_adapter_cover_x1.stl",
       "sizeBytes": 209484,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2793,11 +2806,6 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "1"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -2808,6 +2816,11 @@
       "name": "nh36_usb_adapter_micron_mount_x1.stl",
       "sizeBytes": 270284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2821,11 +2834,6 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "1"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -2836,6 +2844,11 @@
       "name": "skirt_fan_pcb_x1.stl",
       "sizeBytes": 360884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -2849,11 +2862,6 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "1"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -3144,6 +3152,11 @@
       "name": "compact_mount_a_x1.stl",
       "sizeBytes": 38184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "OPTIONAL"
@@ -3177,6 +3190,11 @@
       "name": "compact_mount_b_x1.stl",
       "sizeBytes": 38184,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "OPTIONAL"
@@ -3238,6 +3256,12 @@
       "name": "wago_mount_412_with_bed_fans_x1.stl",
       "sizeBytes": 115684,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "formbot",
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "OPTIONAL"
@@ -3266,6 +3290,11 @@
       "name": "wago_mount_412_x1.stl",
       "sizeBytes": 104884,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "OPTIONAL"
@@ -3378,6 +3407,12 @@
       "name": "bed_wagos_3.stl",
       "sizeBytes": 180134,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "ldo"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -3401,6 +3436,12 @@
       "name": "bed_wagos_5.stl",
       "sizeBytes": 187284,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none",
+            "formbot"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "FUNCTIONAL"
@@ -3572,6 +3613,11 @@
       "name": "[a]_logo_x1.stl",
       "sizeBytes": 2084,
       "props": {
+        "fba2279a-871c-4294-85ed-e824c26ba796": {
+          "values": [
+            "none"
+          ]
+        },
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
             "COSMETIC"
@@ -3592,39 +3638,6 @@
             "m10_mmu",
             "ecas_mmu",
             "no_collect_mmu"
-          ]
-        }
-      }
-    },
-    {
-      "id": "9f386013-9ffc-4a91-9555-034fae215af9",
-      "path": "STLs/Panels/[a]_skinny_twist_lock_key_x50.stl",
-      "name": "[a]_skinny_twist_lock_key_x50.stl",
-      "sizeBytes": 179984,
-      "props": {
-        "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
-          "values": [
-            "COSMETIC"
-          ]
-        },
-        "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
-          "values": [
-            "ACCENT"
-          ]
-        },
-        "931a2c83-a6e7-407c-9b27-81188e4e791f": {
-          "values": [
-            "50"
-          ]
-        },
-        "975bb2f1-a7d5-4694-817e-78054d52e62c": {
-          "values": [
-            "twist"
-          ]
-        },
-        "fba2279a-871c-4294-85ed-e824c26ba796": {
-          "values": [
-            "ldo"
           ]
         }
       }
@@ -3994,6 +4007,7 @@
       "props": {
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
+            "COSMETIC",
             "FUNCTIONAL"
           ]
         },
@@ -4007,9 +4021,11 @@
             "1"
           ]
         },
-        "56b33242-8fc9-45e0-8fe3-c2139ae47aa1": {
+        "ab196196-824a-41d7-bb0e-b247620feac9": {
           "values": [
-            "yes"
+            "ecas_mmu",
+            "m10_mmu",
+            "no_collect_mmu"
           ]
         }
       }
@@ -4034,6 +4050,11 @@
           "values": [
             "15"
           ]
+        },
+        "975bb2f1-a7d5-4694-817e-78054d52e62c": {
+          "values": [
+            "screw"
+          ]
         }
       }
     },
@@ -4056,6 +4077,11 @@
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
             "16"
+          ]
+        },
+        "975bb2f1-a7d5-4694-817e-78054d52e62c": {
+          "values": [
+            "screw"
           ]
         }
       }
@@ -4137,7 +4163,8 @@
       "props": {
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
-            "COSMETIC"
+            "COSMETIC",
+            "FUNCTIONAL"
           ]
         },
         "210d4269-ce4e-4cb6-95f8-13b89e4e7e79": {
@@ -4165,6 +4192,7 @@
       "props": {
         "9896351b-2dd0-4f86-b3d2-72929b08a3b7": {
           "values": [
+            "FUNCTIONAL",
             "COSMETIC"
           ]
         },
@@ -4565,11 +4593,6 @@
         "067fe765-4f15-4b69-9f90-e34b0b6705e0": {
           "values": [
             "180"
-          ]
-        },
-        "ba5b4b62-8567-42c5-8d3d-82b36bffc5be": {
-          "values": [
-            "headless"
           ]
         }
       }
@@ -5290,7 +5313,7 @@
         },
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
-            "1"
+            "2"
           ]
         },
         "b387f5cf-7921-4dbd-aafd-6624eecd9911": {
@@ -5318,7 +5341,7 @@
         },
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
-            "1"
+            "2"
           ]
         },
         "b387f5cf-7921-4dbd-aafd-6624eecd9911": {
@@ -5346,7 +5369,7 @@
         },
         "931a2c83-a6e7-407c-9b27-81188e4e791f": {
           "values": [
-            "1"
+            "2"
           ]
         },
         "b387f5cf-7921-4dbd-aafd-6624eecd9911": {

@@ -79,7 +79,6 @@ jobs:
           FILES=(
             'STLs/Electronics/Controller_Mounts/LDO/Leviathan_2pc.stl'
             'STLs/Electronics/Controller_Mounts/pcb_din_clip_x3.stl'
-            'STLs/Electronics/PSU_Mounts/UHP_200_din_bracket_x2.stl'
             'STLs/Electronics/1515_Din_rail_mount_x4.stl'
             'STLs/Gantry/AB_Drives/double_shear_mounts/[a]_double_shear_a_drive_x1.stl'
             'STLs/Gantry/AB_Drives/double_shear_mounts/[a]_double_shear_b_drive_x1.stl'
@@ -105,6 +104,7 @@ jobs:
             'STLs/MISC/[a]_handle_mounting_cover_b_x2.stl'
             'STLs/MISC/[a]_railstops_x8.stl'
             'STLs/MISC/main_handle_x2.stl'
+            'STLs/MISC/Bed_Fans/**'
             'STLs/MISC/Filter/[a]_cartridge_lid_x1.stl'
             'STLs/MISC/Filter/[a]_cartridge_removal_key_x1.stl'
             'STLs/MISC/Filter/[a]_filter_magnet_insert_x2.stl'
@@ -292,6 +292,8 @@ jobs:
             'STLs/Z_Idlers/[a]_z_idler_toothed_pulley_pinned_x4.stl'
             'STLs/Z_Idlers/idler_body_x4.stl'
             'STLs/MISC/bed_wagos_5.stl'
+            'STLs/Frame/[a]_1515_angled_bracket_x4.stl'  
+            'STLs/MISC/Filter/wago_mount_412_with_bed_fans_x1.stl'
           )
 
           TO_ZIP=()
