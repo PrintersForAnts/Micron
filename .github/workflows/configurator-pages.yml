@@ -1,6 +1,6 @@
 name: Publish configurator
 
-# Publishes the Micron home page, configurator/ and STLs/ to GitHub Pages. The whole repository is over the
+# Publishes the Micron home page, configurator/, mods, the manual and STLs/ to GitHub Pages. The whole repository is over the
 # 1 GB Pages limit. The page is served at https://<owner>.github.io/<repo>/configurator/
 on:
   push:
@@ -9,6 +9,7 @@ on:
       - 'configurator/**'
       - 'STLs/**'
       - 'Mods/**'
+      - 'Documentation/Micron_R1_Manual_WIP.pdf'
       - '.github/workflows/configurator-pages.yml'
   workflow_dispatch:
 
@@ -34,6 +35,7 @@ jobs:
             configurator
             STLs
             Mods
+            Documentation
           # History without the old files, for the date on each mod
           fetch-depth: 0
           filter: blob:none
@@ -61,6 +63,11 @@ jobs:
           python3 -m venv /tmp/py
           /tmp/py/bin/pip install -q markdown==3.11 nh3==0.3.8 numpy pillow
           /tmp/py/bin/python website/_micron/mods/build.py . _site/mods
+      # Turns the manual's PDF into web pages, so replacing the PDF updates them
+      - name: Build the manual
+        run: |
+          /tmp/py/bin/pip install -q pymupdf==2.3
+          /tmp/py/bin/python website/_micron/manual/build.py Documentation/Micron_R1_Manual_WIP.pdf _site/manual
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
